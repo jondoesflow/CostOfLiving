@@ -51,7 +51,7 @@ To put the bigger numbers in context: Cheap Watts counts a tumble dryer load as 
 
 This is where the real difference is. [Electrical Safety First](https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/lighting/christmas-lights/) says "LED Christmas lights can use 80-90% less electricity than filament lamps, so they are less expensive to run and typically last up to 60 times longer."
 
-So if you've got a set of old filament lights that has done twenty Christmases, check the wattage. If it's in the hundreds of watts, it's the one costing you money. Replacing a working LED set to save money makes no sense at a few pence a night, though.
+So if you've got a set of old filament lights that has done twenty Christmases, check the wattage. If it's in the hundreds of watts, it's the one costing you money. Replacing a working LED set with a newer one to save money makes no sense at a few pence a night, though.
 
 The same page also makes a safety point about older lights: sets "you have used for years may not be designed to contend with damp winter weather or meet rigorous new safety standards." That's a better reason to retire them than the electricity.
 
@@ -68,7 +68,7 @@ On Cosy Octopus in Yorkshire on 29 November 2026, from the Octopus price data, 4
 A few pence. Not worth sitting in the dark over, but it's worth knowing two things:
 
 - If you'd be happy with lights from 7pm instead of 4pm, you skip the dearest hours.
-- A timer switching them on and off at set times stops them running longer than you meant. Electrical Safety First's advice is to switch the lights off and unplug them before you go to bed or go out, so set the off time before bedtime, not after.
+- A timer switching them on and off at set times stops them running longer than you meant. Electrical Safety First's advice is to switch the lights off and unplug them before you go to bed or go out, so set the off time before bedtime, not after. The timer handles the switching off; unplugging is still their advice when you go to bed or go out.
 
 ## Staying safe
 
@@ -88,7 +88,7 @@ Running cost is the small part of this. The [Electrical Safety First Christmas l
 
 1. **Check the wattage.** It's on the plug, transformer or box. That one number tells you everything.
 2. **Retire the power-hungry old sets.** Filament lights in the hundreds of watts are where the money goes, and they may not meet current safety standards.
-3. **Set a timer.** On at dusk, off before bed, so they never run all night by accident.
+3. **Set a timer.** On at dusk, off before bed, so they never run all night by accident. Unplug them at bedtime too.
 4. **Measure if you're not sure.** An energy monitoring plug shows what a set really uses in an evening, which is handy if the label is missing or worn off.
 
 ## Next step
