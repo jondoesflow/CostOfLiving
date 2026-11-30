@@ -2,18 +2,38 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { OFFERS, offersFor, offerActive, offerLink } from "../../src/offers.js";
 
-const duo = OFFERS.find((o) => o.id === 4162961); // Swan Nordic Duo, 5 to 30 Nov 2026
+// Simply LED BULBS10 runs from 19 May 2020 to 30 May 2030, so the examples below
+// don't break each time a short-lived code ends and comes out of OFFERS.
+const bulbs = OFFERS.find((o) => o.id === 919337);
 
 test("an offer is only active between its start and end", () => {
-  assert.equal(offerActive(duo, new Date("2026-11-04T12:00:00Z")), false);
-  assert.equal(offerActive(duo, new Date("2026-11-10T12:00:00Z")), true);
-  assert.equal(offerActive(duo, new Date("2026-12-01T00:00:00Z")), false);
+  assert.equal(offerActive(bulbs, new Date("2020-05-01T12:00:00Z")), false);
+  assert.equal(offerActive(bulbs, new Date("2026-11-10T12:00:00Z")), true);
+  assert.equal(offerActive(bulbs, new Date("2030-06-01T00:00:00Z")), false);
 });
 
-test("ended offers are left out, offers still to start are kept for the page script", () => {
+test("every offer is hidden before it starts, shows once started and is gone after it ends", () => {
   const all = OFFERS.map((o) => o.mid);
-  assert.ok(offersFor("gifts:air-fryers-slow-cookers", new Date("2026-11-04T12:00:00Z"), all).includes(duo));
-  assert.ok(!offersFor("gifts:air-fryers-slow-cookers", new Date("2026-12-01T00:00:00Z"), all).includes(duo));
+  for (const o of OFFERS) {
+    const starts = new Date(o.starts).getTime();
+    const ends = new Date(o.ends).getTime();
+    assert.equal(offerActive(o, new Date(starts - 60000)), false, `${o.id} before start`);
+    assert.equal(offerActive(o, new Date(starts)), true, `${o.id} at start`);
+    assert.equal(offerActive(o, new Date(starts + 60000)), true, `${o.id} after start`);
+    assert.equal(offerActive(o, new Date(ends)), false, `${o.id} at end`);
+    for (const place of o.places) {
+      assert.ok(offersFor(place, new Date(starts - 60000), all).includes(o), `${o.id} kept for the page script before it starts (${place})`);
+      assert.ok(!offersFor(place, new Date(ends), all).includes(o), `${o.id} left out once ended (${place})`);
+    }
+  }
+});
+
+test("an offer only shows in the places it lists", () => {
+  const all = OFFERS.map((o) => o.mid);
+  for (const o of OFFERS) {
+    const during = new Date(new Date(o.starts).getTime() + 60000);
+    assert.ok(!offersFor("cost:not-a-real-page", during, all).includes(o), `${o.id} outside its places`);
+  }
 });
 
 test("offers only show for programmes we've joined", () => {
@@ -30,17 +50,6 @@ test("every offer has a valid window, a place and an https retailer page", () =>
 });
 
 test("offer links go through Awin with the landing page last", () => {
-  const href = offerLink(duo, "offer-test");
-  assert.match(href, /awinmid=16860&awinaffid=3143222&clickref=offer-test&ued=/);
-});
-
-test("Black Friday codes are hidden before 23 November and gone after they end", () => {
-  const all = OFFERS.map((o) => o.mid);
-  const swan = OFFERS.find((o) => o.id === 4162940);
-  assert.equal(offerActive(swan, new Date("2026-11-22T23:59:00Z")), false);
-  assert.equal(offerActive(swan, new Date("2026-11-23T12:00:00Z")), true);
-  assert.ok(offersFor("gifts:air-fryers-slow-cookers", new Date("2026-11-16T12:00:00Z"), all).includes(swan));
-  assert.ok(!offersFor("gifts:air-fryers-slow-cookers", new Date("2026-12-01T00:00:00Z"), all).includes(swan));
-  assert.equal(offerActive(swan, new Date("2026-11-30T23:00:00Z")), true);
-  assert.equal(offerActive(swan, new Date("2026-12-01T00:00:00Z")), false);
+  const href = offerLink(bulbs, "offer-test");
+  assert.match(href, /awinmid=5190&awinaffid=3143222&clickref=offer-test&ued=/);
 });
