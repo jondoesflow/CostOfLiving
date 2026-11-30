@@ -85,3 +85,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] Is it worth switching energy tariff this winter? How to check with your own data (tariffs; tool: switch) (2026-11-28)
 - [x] How much does it cost to run Christmas lights? (seasonal; tool: when) (2026-11-29: added when every queued topic was used)
 - [x] Oil-filled radiator or fan heater: which is cheaper to run? (heating; tool: gas) (2026-11-06)
+- [x] Is electricity cheaper at the weekend in the UK? (tariffs; tool: when) (2026-11-30: added when every queued topic was used)
