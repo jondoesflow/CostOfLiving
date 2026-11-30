@@ -76,7 +76,7 @@ Cheap Watts uses a typical figure of 4.0 kWh for a full tumble dryer load, over 
 
 The Agile rows are averages over the month and assume the load is spread evenly, so treat them as estimates. Your own dryer may use more or less than 4 kWh, and the energy label or a monitoring plug will tell you.
 
-The pattern is clear. On Agile, moving the load from a weekday to the weekend saved about 8p. Moving it out of the teatime peak saved more than £1. Time of day beat day of the week by a long way.
+The pattern is clear. On Agile, moving the load from a weekday to the weekend saved about 8p. Moving it out of the teatime peak saved about £1 at the weekend and £1.14 on a weekday. Time of day beat day of the week by a long way.
 
 The overnight rows are the cheapest, but they come with a safety question. [Devon and Somerset Fire and Rescue](https://www.dsfire.gov.uk/news/safety/why-you-shouldnt-use-washing-machines-and-tumble-dryers-night) quotes one of its crew managers: "The safest time to use electricals is when you are awake, and definitely in the house." On Cosy, the 1pm to 4pm window is a cheap option you can use while you're up and about, weekdays or weekends.
 
