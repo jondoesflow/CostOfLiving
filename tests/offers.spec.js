@@ -46,7 +46,7 @@ test("offers appear on the pages they're for", async ({ page }) => {
   await page.goto("/cost-to-run/lights/");
   await expect(page.locator(".offers")).toContainText("BULBS10");
   await page.goto("/gifts/air-fryers-slow-cookers/");
-  await expect(page.locator(".offers")).toContainText("Swan Nordic Duo");
+  await expect(page.locator(".offers")).toContainText("SWAN12");
   await page.goto("/cost-to-run/washer/");
   await expect(page.locator(".offers")).toHaveCount(0);
   await expect(page.locator('footer a[href="/offers/"]')).toHaveCount(1);
