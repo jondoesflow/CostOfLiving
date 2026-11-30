@@ -15,11 +15,21 @@ export const OFFERS = [
   {
     id: 4193327, mid: 20823, retailer: "Tower",
     title: "20% off selected Tower Christmas gifts",
-    detail: "Tower's code for selected products in its Christmas gifting range.",
+    detail: "Tower's code for selected products in its Christmas gifting range, which includes some of its slow cookers and an air fryer.",
     code: "GIFT",
     url: "https://www.towerhousewares.co.uk/products/gifting",
     starts: "2026-12-01T00:01:00Z", ends: "2026-12-18T23:59:00Z",
-    places: ["offers", "gifts:air-fryers-slow-cookers"],
+    places: ["offers"],
+    checked: "2026-11-30",
+  },
+  {
+    id: 4193432, mid: 16860, retailer: "Swan",
+    title: "20% off full-price Swan Christmas gifts",
+    detail: "Swan's code for full-price items in its Christmas gifting range, which includes some of its slow cookers and an air fryer. Minimum order £39.99; excludes microwaves and spares.",
+    code: "GIFT",
+    url: "https://shop.swan-brand.co.uk/products/gifting",
+    starts: "2026-12-01T00:01:00Z", ends: "2026-12-06T23:59:00Z",
+    places: ["offers"],
     checked: "2026-11-30",
   },
   {

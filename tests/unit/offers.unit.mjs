@@ -18,12 +18,21 @@ test("every offer is hidden before it starts, shows once started and is gone aft
     const starts = new Date(o.starts).getTime();
     const ends = new Date(o.ends).getTime();
     assert.equal(offerActive(o, new Date(starts - 60000)), false, `${o.id} before start`);
+    assert.equal(offerActive(o, new Date(starts)), true, `${o.id} at start`);
     assert.equal(offerActive(o, new Date(starts + 60000)), true, `${o.id} after start`);
     assert.equal(offerActive(o, new Date(ends)), false, `${o.id} at end`);
     for (const place of o.places) {
       assert.ok(offersFor(place, new Date(starts - 60000), all).includes(o), `${o.id} kept for the page script before it starts (${place})`);
       assert.ok(!offersFor(place, new Date(ends), all).includes(o), `${o.id} left out once ended (${place})`);
     }
+  }
+});
+
+test("an offer only shows in the places it lists", () => {
+  const all = OFFERS.map((o) => o.mid);
+  for (const o of OFFERS) {
+    const during = new Date(new Date(o.starts).getTime() + 60000);
+    assert.ok(!offersFor("cost:not-a-real-page", during, all).includes(o), `${o.id} outside its places`);
   }
 });
 
