@@ -157,6 +157,14 @@ longer lists it, so it came out. The offer tests that used it as their example
 now use Simply LED BULBS10 (2020 to 2030). Swan BLACKFRIDAY and the Swan Nordic
 Duo offer end tonight (30 Nov, 23:59 UTC) and will come out on the next check.
 
+30 November 2026 (evening): Awin dropped the Swan Nordic Duo offer a few hours
+before its end, so it came out. Added Tower GIFT (20% off selected Christmas
+products, 1 Dec 00:01 to 18 Dec 23:59 UTC): Tower's gifting page lists slow
+cookers and an air fryer alongside other gifts, so it goes on `/offers/` and the
+air fryer and slow cooker gift page. Swan BLACKFRIDAY ends at 23:59 tonight and
+comes out on the next check. The offer unit tests now check every offer's
+window instead of naming short-lived codes.
+
 ## Disclosure
 
 Every pick is labelled as an affiliate link wherever it appears, and the
