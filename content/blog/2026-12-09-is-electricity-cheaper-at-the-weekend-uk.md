@@ -5,7 +5,6 @@ date: 2026-12-09
 keywords: is electricity cheaper at the weekend, is electricity cheaper on sundays uk, weekend electricity prices uk, cheapest day to use electricity, agile octopus weekend prices
 tool: when
 draft: false
-products: schedule-plug
 ---
 
 Short answer: **for most UK households, no. On a standard flat tariff you pay the same price per unit every hour of every day, weekends included. Fixed time-of-use tariffs such as Octopus Go, Cosy Octopus and EDF's time of use tariff repeat the same pattern seven days a week too. The only tariffs where the weekend made a real difference were the ones that follow wholesale prices: on Agile Octopus in Yorkshire, weekends in November 2026 averaged about 4p a unit less than weekdays.**
@@ -78,14 +77,14 @@ The Agile rows are averages over the month and assume the load is spread evenly,
 
 The pattern is clear. On Agile, moving the load from a weekday to the weekend saved about 8p. Moving it out of the teatime peak saved about £1 at the weekend and £1.14 on a weekday. Time of day beat day of the week by a long way.
 
-The overnight rows are the cheapest, but they come with a safety question. [Devon and Somerset Fire and Rescue](https://www.dsfire.gov.uk/news/safety/why-you-shouldnt-use-washing-machines-and-tumble-dryers-night) quotes one of its crew managers: "The safest time to use electricals is when you are awake, and definitely in the house." On Cosy, the 1pm to 4pm window is a cheap option you can use while you're up and about, weekdays or weekends.
+The overnight rows are the cheapest, but they come with a safety question. [Devon and Somerset Fire and Rescue](https://www.dsfire.gov.uk/news/safety/why-you-shouldnt-use-washing-machines-and-tumble-dryers-night) quotes one of its crew managers: "The safest time to use electricals is when you are awake, and definitely in the house." [Electrical Safety First](https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/kitchen-appliances/tumble-dryers/) agrees for tumble dryers: "Although electricity costs can be cheaper at night, it's best to avoid running your tumble dryer overnight if possible." On Cosy, the 1pm to 4pm window is a cheap option you can use while you're up and about, weekdays or weekends.
 
 ## So when should you do the washing?
 
 1. **On a flat tariff:** whenever suits you. No day or hour is cheaper, so don't rearrange your weekend for it.
 2. **On Go, Cosy or EDF Time of Use:** aim for the cheap hours, which fall at the same times every day. Saturday is no better than Tuesday.
 3. **On Agile or another dynamic tariff:** look at the prices for the day ahead and pick the cheapest slot. Weekends often have more of them, but check rather than assume, and steer clear of 4pm to 7pm on any day.
-4. **Whatever you're on:** a smart plug with a timer makes it easy to start a load in a cheap window without being there to press the button. Just keep the safety advice above in mind for anything that heats up.
+4. **Whatever you're on:** if your washing machine or dryer has a delay start, use that to hit a cheap window. Don't add a plug-in timer unless the manual says it's fine: some manufacturers rule it out, such as this [Bosch washing machine manual](https://media3.bosch-home.com/Documents/9002045117_A.pdf), which says "Never equip the appliance with an external switching device, e.g. a timer or remote control."
 
 ## Next step
 
