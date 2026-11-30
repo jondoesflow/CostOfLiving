@@ -152,6 +152,11 @@ BLACKFRIDAY (23 Nov 00:01 to 30 Nov 23:59 UTC). They stay hidden until they
 start. Not added: Tower's Slush 'n' Whip £100 off (25 to 30 Nov), not
 energy-saving kit.
 
+30 November 2026: Tower BLACKFRIDAY ended on 29 Nov at 23:59 UTC and Awin no
+longer lists it, so it came out. The offer tests that used it as their example
+now use Simply LED BULBS10 (2020 to 2030). Swan BLACKFRIDAY and the Swan Nordic
+Duo offer end tonight (30 Nov, 23:59 UTC) and will come out on the next check.
+
 ## Disclosure
 
 Every pick is labelled as an affiliate link wherever it appears, and the

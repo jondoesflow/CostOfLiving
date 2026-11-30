@@ -22,21 +22,23 @@ test("an offer past its end date is hidden, and the empty message shows when non
   await expect(page.getByText("There are no offers running at the moment.")).toBeVisible();
 });
 
+// Simply LED's BULBS10 runs from 19 May 2020 to 30 May 2030, so these two tests
+// don't depend on a short-lived code still being on the site.
 test("an offer that hasn't started yet stays hidden until its start", async ({ page }) => {
-  await page.clock.install({ time: new Date("2026-11-20T12:00:00Z") });
+  await page.clock.install({ time: new Date("2020-05-01T12:00:00Z") });
   await page.goto("/offers/");
-  const blackFriday = page.locator('[data-offer-starts="2026-11-23T00:01:00Z"]');
-  await expect(blackFriday).toHaveCount(2);
-  for (const li of await blackFriday.all()) await expect(li).toBeHidden();
+  const bulbs = page.locator('[data-offer-starts="2020-05-19T12:35:00Z"]');
+  await expect(bulbs).toHaveCount(1);
+  await expect(bulbs).toBeHidden();
 });
 
 test("an offer shows once its start time has passed", async ({ page }) => {
-  await page.clock.install({ time: new Date("2026-11-24T12:00:00Z") });
+  await page.clock.install({ time: new Date("2020-06-01T12:00:00Z") });
   await page.goto("/offers/");
-  const blackFriday = page.locator('[data-offer-starts="2026-11-23T00:01:00Z"]');
-  await expect(blackFriday).toHaveCount(2);
-  for (const li of await blackFriday.all()) await expect(li).toBeVisible();
-  await expect(page.locator(".offers li:not([hidden])", { hasText: "BLACKFRIDAY" })).toHaveCount(2);
+  const bulbs = page.locator('[data-offer-starts="2020-05-19T12:35:00Z"]');
+  await expect(bulbs).toHaveCount(1);
+  await expect(bulbs).toBeVisible();
+  await expect(page.locator(".offers li:not([hidden])", { hasText: "BULBS10" })).toHaveCount(1);
 });
 
 test("offers appear on the pages they're for", async ({ page }) => {
