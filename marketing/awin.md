@@ -169,6 +169,9 @@ that page lists and a reader there could assume the code covers them. Swan
 BLACKFRIDAY ends at 23:59 tonight and comes out on the next check. The offer
 unit tests now check every offer's window instead of naming short-lived codes.
 
+1 December 2026: Swan BLACKFRIDAY ended on 30 Nov at 23:59 UTC and Awin no
+longer lists it, so it came out. No test named it, so none needed changing.
+
 ## Disclosure
 
 Every pick is labelled as an affiliate link wherever it appears, and the
