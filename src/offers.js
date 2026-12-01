@@ -33,16 +33,6 @@ export const OFFERS = [
     checked: "2026-11-30",
   },
   {
-    id: 4162940, mid: 16860, retailer: "Swan",
-    title: "25% off sitewide at Swan",
-    detail: "Swan's Black Friday code. Excludes clearance, sale items, fridges, microwaves, spares and selected special offers.",
-    code: "BLACKFRIDAY",
-    url: "https://shop.swan-brand.co.uk/",
-    starts: "2026-11-23T00:01:00Z", ends: "2026-11-30T23:59:00Z",
-    places: ["offers", "gifts:air-fryers-slow-cookers"],
-    checked: "2026-11-16",
-  },
-  {
     id: 2563170, mid: 16860, retailer: "Swan",
     title: "12% off full-price Swan orders over £39.99",
     detail: "Applies to full-price orders over £39.99 on Swan's website.",
