@@ -10,7 +10,7 @@ products: monitor-plug
 
 Short answer: **a bread maker uses about 0.4 kWh for a basic loaf, which cost about 10p on a standard flat tariff in Yorkshire on 1 December 2026. Baking two loaves a week comes to about £10.65 a year in electricity.**
 
-Three hours sounds like a lot of electricity. It isn't: 0.4 kWh over three hours is an average of about 130 watts, so for most of the programme the machine isn't drawing much power at all.
+Three hours sounds like a lot of electricity. It isn't: 0.4 kWh over three hours works out at an average of only about 130 watts.
 
 Here's the sum, how it compares with baking in the oven, and what the time of day does to the price.
 
