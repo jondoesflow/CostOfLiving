@@ -10,7 +10,7 @@ products: monitor-plug
 
 Short answer: **a bread maker uses about 0.4 kWh for a basic loaf, which cost about 10p on a standard flat tariff in Yorkshire on 1 December 2026. Baking two loaves a week comes to about £10.65 a year in electricity.**
 
-That's a lot less than most people expect from a machine that runs for three hours. Most of that time it's kneading or sitting still while the dough rises, and only the bake at the end needs real heat.
+Three hours sounds like a lot of electricity. It isn't: 0.4 kWh over three hours is an average of about 130 watts, so for most of the programme the machine isn't drawing much power at all.
 
 Here's the sum, how it compares with baking in the oven, and what the time of day does to the price.
 
@@ -44,7 +44,7 @@ The oven fights back if you fill it. Two or three loaves, or bread alongside the
 
 I went through the oven, air fryer and microwave for everyday meals in [air fryer vs oven vs microwave](/blog/air-fryer-vs-oven-vs-microwave-cheapest-per-meal/), if you're weighing up the rest of the kitchen.
 
-One honest point: the electricity is a small part of what a homemade loaf costs. Flour, yeast and the machine itself will usually matter more. This post only covers the electricity, because that's the bit I can check.
+One honest point: electricity isn't the only cost of a homemade loaf. Flour, yeast and the machine itself cost money too. This post only covers the electricity, because that's the bit I can check.
 
 ## What the time of day does to the price
 
@@ -61,12 +61,12 @@ On a time-of-use tariff it does. These are the Direct Debit unit rates for Yorks
 | Octopus Go, daytime | 33.06p | 13p |
 | Octopus Go, 12.30am to 3.30am | 9.40p | 4p |
 
-To keep the sums simple, I've spread the 0.4 kWh evenly across the three hours. In reality most of it goes on the bake at the end, so what matters most is the price when the programme finishes. Treat these as estimates.
+To keep the sums simple, I've spread the 0.4 kWh evenly across the three hours. A real bread maker won't draw power perfectly evenly, so treat these as estimates.
 
 A few things stand out:
 
-- On Cosy, the cheap afternoon slot halves the cost of a loaf, and the 4pm to 7pm peak nearly doubles it. Finishing before 4pm is the easy win.
-- On Octopus Go, the daytime rate is dearer than a flat tariff. A loaf baked during the day costs more on Go than on Flexible Octopus. Go is built around cheap night hours, and Octopus describes it as "the smart EV tariff", so check it suits your whole household before planning your baking around it.
+- On Cosy, the cheap afternoon slot halves the cost of a loaf, and the 4pm to 7pm peak adds about 70%. Finishing before 4pm is the easy win.
+- On Octopus Go, the daytime rate is dearer than a flat tariff. A loaf baked during the day costs more on Go than on Flexible Octopus. Go is built around cheap night hours. Octopus describes Go as "the smart EV tariff" and Cosy as "a heat pump tariff", so check whether you qualify and whether they suit your whole household before planning your baking around it.
 - The cheapest loaf is one baked in the night or early morning. Many bread makers have a delay timer for exactly this, so the bread is ready at breakfast. That raises a safety question.
 
 Put in pounds, the savings are small. Moving two loaves a week from a flat tariff to the cheap Cosy hours saves about £5 a year. Moving them into the Go night hours saves about £6.74. It's nice to have, but it isn't a reason to change tariff on its own.
@@ -84,7 +84,7 @@ That page doesn't cover delay timers or baking while you sleep. [Devon and Somer
 
 Read what your own machine's manual says about the delay timer, weigh a saving of a few pence a loaf against your own circumstances, and make sure your smoke alarms work.
 
-If you'd rather not run it overnight, the Cosy afternoon window gives you the same cheap price while you're up and about.
+If you'd rather not run it overnight and you're on Cosy, the afternoon window gives you the same cheap price while you're up and about.
 
 ## How to get the most from it
 
