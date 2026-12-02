@@ -113,7 +113,7 @@ If your heaters are unreliable, Citizens Advice says tenants should tell their l
 1. Input: set it each evening for tomorrow's weather and how much you'll be in.
 2. Output: lowest before bed, low through the day, higher in the evening.
 3. Boost: avoid it. Raise the input instead.
-4. Tariff: make sure you are on a time-of-use tariff, and know your off-peak hours.
+4. Tariff: ask your supplier whether a time-of-use tariff suits how you use your heaters, and know your off-peak hours.
 
 ## Next step
 
