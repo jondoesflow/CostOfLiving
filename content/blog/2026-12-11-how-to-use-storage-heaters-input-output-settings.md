@@ -10,7 +10,7 @@ draft: false
 
 Short answer: **the input dial decides how much heat your storage heater soaks up overnight on cheap electricity, and the output dial decides how fast it lets that heat out the next day. Set the input for tomorrow's weather, keep the output low until you need it, turn it right down before bed, and avoid the boost button.**
 
-Most of the money is lost when those two dials are the wrong way round, or when boost does the work the overnight charge should have done. On an Economy 7 tariff in London on 2 December 2026, electricity used in the night hours cost 13.99p per kWh and electricity in the day cost 33.11p. Boost runs on the day rate.
+Most of the money is lost when those two dials are the wrong way round, or when boost does the work the overnight charge should have done. On Flexible Octopus Economy 7 in London on 2 December 2026, electricity used in the night hours cost 13.99p per kWh and electricity in the day cost 33.11p. Boost runs on the day rate.
 
 ## How a storage heater works
 
@@ -56,7 +56,7 @@ It also says to keep the morning and daytime output as low as is comfortable. Th
 
 ## Why boost costs you more
 
-Many storage heaters have a boost or "extra heat" setting. Citizens Advice says boost and extra-heat settings use peak-rate electricity, so they are expensive.
+Many storage heaters have a boost or "extra heat" setting. Citizens Advice says boost and extra-heat settings use peak-rate electricity, which costs more on a time-of-use tariff.
 
 Here is what that means in pounds. Cheap Watts uses a typical figure for a plug-in electric heater of 2kW for two hours, which is 4 kWh. On the London Economy 7 rates from 2 December 2026:
 
@@ -67,7 +67,7 @@ Here is what that means in pounds. Cheap Watts uses a typical figure for a plug-
 
 That is my sum from the rates below, and a storage heater does not give back every unit of stored heat at the exact moment you want it, so the real gap will vary. But the day rate is about 2.4 times the night rate, and that is the gap you pay every time boost kicks in.
 
-So if you keep running out of heat, Citizens Advice's advice is to raise the input overnight rather than reaching for boost. On some models, extra heat comes on automatically when the stored heat runs out. On digital models, Citizens Advice suggests turning off "auto boost", as it can run up costs.
+So if you keep running out of heat, Citizens Advice's advice is to raise the input overnight rather than reaching for boost. On some models, extra heat comes on automatically when the stored heat runs out. On digital models, Citizens Advice suggests turning off "auto boost".
 
 ## Digital storage heaters
 
@@ -77,7 +77,7 @@ For these, Citizens Advice suggests:
 
 - Set the thermostat, usually between 18°C and 21°C. Don't set it below 21°C if you have a health condition that the cold makes worse.
 - Use the built-in timer programmes (such as "out all day") or set your own.
-- Turn off auto boost and avoid using boost regularly.
+- Turn off auto boost.
 - In warm weather, turn the heater off at the wall. Your settings are usually kept by a battery backup.
 
 A room thermometer is a cheap way to check whether your settings are actually giving you the temperature you think, rather than guessing from how warm the heater feels.
