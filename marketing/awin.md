@@ -80,7 +80,7 @@ including to the UK, so Jon decided on 13 Nov 2026 not to use it (see below).
 | --- | --- | --- | --- |
 | brkox | 129093 | 9 Nov 2026 | LED light kits for LEGO sets, sold to US collectors in US dollars. Jon decided on 11 November 2026: US-only, so don't use it. |
 | Meross Smarthome | 107077 | 11 Nov 2026 | Sells to UK buyers in US dollars ($30.99 for the UK MSS315MA 2-pack on 11 Nov 2026). Jon decided on 13 Nov 2026 to drop it and use Shelly for the smart plug pick. |
-| BLUETTI UK | 32273 | 18 Nov 2026 | Waiting for terms: "Cheap Watts/Awin terms/32273*.pdf" is not in OneDrive yet. Awin's API shows a UK programme in GBP with deep linking allowed and 5% commission, and the shop (bluettipower.co.uk) prices in GBP. Its two vouchers (APEXAFF6 and EL400AFF6, an extra 6% off two power station ranges, until 7 Dec 2026) wait until the terms are read. |
+| BLUETTI UK | 32273 | 18 Nov 2026 | Waiting for terms: "Cheap Watts/Awin terms/32273*.pdf" is not in OneDrive yet. Awin's API shows a UK programme in GBP with deep linking allowed and 5% commission, and the shop (bluettipower.co.uk) prices in GBP. Its vouchers (among them APEXAFF6 and EL400AFF6, an extra 6% off two power station ranges, until 7 Dec 2026; EL100MAFF6OFF, 6% off the Elite 100 mini, until 24 Feb 2027; and EL30MAFF5, 5% off the Elite 30 mini, until 29 Jan 2027) wait until the terms are read. |
 
 ## Rejections
 
@@ -171,6 +171,13 @@ unit tests now check every offer's window instead of naming short-lived codes.
 
 1 December 2026: Swan BLACKFRIDAY ended on 30 Nov at 23:59 UTC and Awin no
 longer lists it, so it came out. No test named it, so none needed changing.
+
+2 December 2026: added Swan's sale price on its 20 litre dehumidifier (£149.99
+instead of £199.99, no code, 2 Dec 09:01 to 31 Jan 2027 09:00 UTC), checked on
+Swan's product page the same morning. It goes on `/offers/` and the dehumidifier
+running-cost page, as the site already covers dehumidifiers. Awin also listed a
+BLUETTI code, EL30MAFF5 (5% off the Elite 30 mini, until 29 Jan 2027); like
+BLUETTI's other codes it waits until the terms are read.
 
 ## Disclosure
 
