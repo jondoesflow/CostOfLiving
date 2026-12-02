@@ -33,6 +33,16 @@ export const OFFERS = [
     checked: "2026-11-30",
   },
   {
+    id: 4195712, mid: 16860, retailer: "Swan",
+    title: "£50 off the Swan 20 litre dehumidifier",
+    detail: "Sale price on Swan's website, £149.99 instead of £199.99 (2 December 2026), no code needed.",
+    code: null,
+    url: "https://shop.swan-brand.co.uk/dehumidifiers/swan-20-litre-dehumidifier",
+    starts: "2026-12-02T09:01:00Z", ends: "2027-01-31T09:00:00Z",
+    places: ["offers", "cost:dehumidifier"],
+    checked: "2026-12-02",
+  },
+  {
     id: 2563170, mid: 16860, retailer: "Swan",
     title: "12% off full-price Swan orders over £39.99",
     detail: "Applies to full-price orders over £39.99 on Swan's website.",
