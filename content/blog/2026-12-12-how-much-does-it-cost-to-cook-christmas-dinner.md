@@ -62,7 +62,7 @@ The oven is the big one, but not everything has to go in it. Here's what the oth
 
 The air fryer and the oven don't cook the same amount, so this isn't a straight swap. An air fryer earns its place when the oven is full and you need room for one more tray of something small, or when the oven can go off sooner because the last batch of potatoes or pigs in blankets can finish elsewhere.
 
-The slow cooker looks dearer than half an hour in the oven, but it's doing eight hours of work. For something that can sit and simmer, like red cabbage or a gravy base, it frees up oven space and you can start it the night before. There's more on that in my post on [what a slow cooker costs to run](/blog/how-much-does-it-cost-to-run-a-slow-cooker/).
+The slow cooker looks dearer than half an hour in the oven, but it's doing eight hours of work. For something that can sit and simmer, like red cabbage or a gravy base, it frees up oven space and can be started hours ahead, while you're up and about. It's best not to leave it running while you sleep: [Devon and Somerset Fire and Rescue](https://www.dsfire.gov.uk/news/safety/why-you-shouldnt-use-washing-machines-and-tumble-dryers-night) says "The safest time to use electricals is when you are awake, and definitely in the house." There's more on that in my post on [what a slow cooker costs to run](/blog/how-much-does-it-cost-to-run-a-slow-cooker/).
 
 I don't have a Cheap Watts figure for the hob, so I haven't put one in.
 
@@ -94,6 +94,6 @@ The rating on your oven's label is its full power draw, so multiplying that by t
 
 A plug-in energy monitor will tell you what your slow cooker or air fryer really uses. An oven that's wired in can't go through one, so the typical figure is your best guide there.
 
-If you're on a time-of-use tariff, the [plan my evening tool](/plan-my-evening/) helps you line up the jobs that can wait, like the slow cooker, the dishwasher after dinner and the washing on Boxing Day, with the cheapest hours.
+If you're on a time-of-use tariff, the [plan my evening tool](/plan-my-evening/) helps you line up the jobs that can wait, like the dishwasher after dinner and the washing on Boxing Day, with the cheapest hours you're awake for.
 
 Then put the kettle on. That's another post.
