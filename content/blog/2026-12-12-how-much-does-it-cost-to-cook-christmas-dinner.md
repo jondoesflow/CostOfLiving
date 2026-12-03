@@ -18,7 +18,7 @@ Here's the sum, a table you can read your own hours off, and what the sides add.
 
 On 3 December 2026, the Flexible Octopus electricity unit rate in Yorkshire was 25.60p per kWh for Direct Debit customers, including VAT (from the [Octopus Energy API](https://api.octopus.energy/v1/products/VAR-22-11-01/)). That's a standard flat tariff, so the time of day doesn't change it. Your rate will be in the same area, and your bill gives the exact figure.
 
-The new price cap starts on 1 January, so it doesn't touch Christmas Day. The rate you pay now is the rate you'll cook at.
+The [new price cap](/blog/january-2027-price-cap-what-it-means-for-your-bill/) starts on 1 January 2027, so it doesn't touch Christmas Day. On a standard variable tariff, the rate you pay now is the rate you'll cook at.
 
 For the oven I've used the typical figure on the Cheap Watts appliance pages, so this post matches the rest of the site: **1.5 kWh for an hour at 200°C.**
 
@@ -88,7 +88,11 @@ Gas is much cheaper per unit. On 3 December 2026, the Flexible Octopus gas rate 
 
 ## What to do next
 
-Look at the rating on your oven (it's on the label or in the manual) and decide how many hours it's likely to be on. Multiply by your unit rate and you have your Christmas dinner number. A plug-in energy monitor will tell you what your slow cooker or air fryer really uses, but an oven that's wired in can't go through a plug-in monitor, so its rating is your best guide there.
+Decide how many hours your oven is likely to be on, then use the sum above: hours × 1.5 kWh × your unit rate. That's your Christmas dinner number.
+
+The rating on your oven's label is its full power draw, so multiplying that by the hours gives a worst case rather than a typical figure. Once it's hot, the oven switches its element on and off to hold the temperature.
+
+A plug-in energy monitor will tell you what your slow cooker or air fryer really uses. An oven that's wired in can't go through one, so the typical figure is your best guide there.
 
 If you're on a time-of-use tariff, the [plan my evening tool](/plan-my-evening/) helps you line up the jobs that can wait, like the slow cooker, the dishwasher after dinner and the washing on Boxing Day, with the cheapest hours.
 
