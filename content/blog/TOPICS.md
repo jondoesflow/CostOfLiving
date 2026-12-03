@@ -87,3 +87,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] Oil-filled radiator or fan heater: which is cheaper to run? (heating; tool: gas) (2026-11-06)
 - [x] Is electricity cheaper at the weekend in the UK? (tariffs; tool: when) (2026-11-30: added when every queued topic was used)
 - [x] How much does it cost to run a bread maker? (habits; tool: plan) (2026-12-01: added when every queued topic was used)
+- [x] How do you use storage heaters properly? Input and output settings explained (heating; tool: when) (2026-12-02: added when every queued topic was used)
