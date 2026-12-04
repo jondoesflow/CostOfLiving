@@ -1,6 +1,6 @@
 ---
 title: Is it cheaper to leave the heating on low all day?
-description: Usually not, says the Energy Saving Trust, but a heat pump or condensing boiler can change that. Here's who each approach suits and how to test it at home.
+description: No, says the Energy Saving Trust, but Heat Geek argues a heat pump or condensing boiler can change that. Here's who each suits and how to test it at home.
 date: 2026-12-13
 keywords: is it cheaper to leave heating on low all day, heating on low all day or timer, leave heating on all day uk, low and slow heating, heating on constantly or when needed
 tool: gas
@@ -61,15 +61,15 @@ Storage heaters are a different system again, charged overnight on cheap electri
 
 ## How to test it in your own home
 
-MSE's advice, backed by Professor Richard Fitton, a heating specialist it spoke to, is to try it. A smart meter makes this easier, but a pen and the meter itself will do.
+MSE's advice, backed by Professor Richard Fitton, a professor of heating Martin Lewis spoke to on his ITV show, is to try it. A smart meter makes this easier, but a pen and the meter itself will do.
 
-1. **Pick two similar weeks.** Try a few days to a week with the heating on a constant low setting, then the same length of time with it on a timer, only coming on when you need it.
+1. **Pick two similar periods.** Try a few days to a week with the heating on a constant low setting, then the same length of time with it on a timer, only coming on when you need it.
 2. **Take meter readings** at the start and end of each period, or use the daily figures in your supplier's app if you have a smart meter.
 3. **Compare the weather too.** A cold week against a mild one will skew the result. Check the average temperature for each week and only compare like with like.
 4. **Keep everything else the same.** Same thermostat setting when the heating's on, same rooms, same people in.
 5. **Check the room temperature.** A cheap room thermometer tells you whether the house actually reached the temperature you set, which matters more than what the dial says.
 
-If the low and slow week used noticeably less gas, it suits your home. If the timer week won, stick with the timer. Either way, you've got a real answer from your own meter rather than an argument from the internet.
+If the low and slow week used noticeably less gas (or electricity, if you have a heat pump), it suits your home. If the timer week won, stick with the timer. Either way, you've got a real answer from your own meter rather than an argument from the internet.
 
 ## Don't let it get too cold
 
@@ -90,4 +90,4 @@ If you have a choice between your central heating and a plug-in heater for one r
 - With plug-in electric heaters, heat the room when you're in it. On 4 December 2026, each hour of a 2kW heater cost about 51p on Flexible Octopus in Yorkshire.
 - The only answer that fits your home comes from your own meter readings.
 
-This week, write down your gas meter reading on Sunday evening, run the heating the way you normally do, and read it again next Sunday. Next week, try the other way. Two numbers will settle the argument for your house.
+This week, write down your gas meter reading (or electricity, if you have a heat pump) on Sunday evening, run the heating the way you normally do, and read it again next Sunday. Next week, try the other way. Two numbers will settle the argument for your house.
