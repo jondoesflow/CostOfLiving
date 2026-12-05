@@ -29,13 +29,13 @@ At the Flexible Octopus Direct Debit rate for Yorkshire on 5 December 2026, 25.6
 | 15 minutes | 0.3 kWh | 8p |
 | 30 minutes | 0.6 kWh | 15p |
 | An hour | 1.2 kWh | 31p |
-| Two 30 minute sessions a week, for a year | 62.4 kWh | £15.97 |
+| Two 30 minute sessions a week, for a year | 62.4 kWh | £15.98 |
 
 If your price per kWh is different, swap it into the sum. Your bill or supplier app shows it.
 
 ## Why the wattage on the label isn't the whole story
 
-The wattage is on your iron's label or in its manual, and for a steam iron it's usually in the thousands. If you ran a 2,400 watt iron flat out for half an hour, it would use 1.2 kWh, which is about 31p at the same rate.
+The wattage is on your iron's label or in its manual, and for a steam iron it's often 2,000 watts or more. If you ran a 2,400 watt iron flat out for half an hour, it would use 1.2 kWh, which is about 31p at the same rate.
 
 That's the ceiling, not what normally happens. An iron has a thermostat. It heats the soleplate to the temperature you've set, then switches the element off, and switches it back on when the plate cools a little. You'll often see the light on the iron go on and off while you work. That's the thermostat doing its job.
 
@@ -67,15 +67,15 @@ On a time-of-use tariff, it changes. These are the Direct Debit unit rates for Y
 | Tariff and time | Price per kWh | 30 minutes of ironing |
 |---|---|---|
 | Flexible Octopus (flat), any time | 25.60p | 15p |
-| Cosy Octopus, 1pm to 4pm | 13.59p | 8p |
-| Cosy Octopus, 7am to 1pm | 27.72p | 17p |
+| Cosy Octopus, 1pm to 4pm or 10pm to midnight | 13.59p | 8p |
+| Cosy Octopus, 7am to 1pm or 7pm to 10pm | 27.72p | 17p |
 | Cosy Octopus, 4pm to 7pm | 41.58p | 25p |
 | Octopus Go, daytime | 33.06p | 20p |
 | Octopus Go, 12.30am to 5.30am | 9.40p | 6p |
 
 A few things stand out:
 
-- On Cosy, ironing in the afternoon costs about a third of ironing in the 4pm to 7pm peak. If you're home in the day, that's an easy move.
+- On Cosy, ironing in the afternoon costs about a third of ironing in the 4pm to 7pm peak. If you're home in the day, that's an easy move. If you're a night owl, 10pm to midnight is just as cheap.
 - On Go, the cheap hours are the middle of the night. That's not a sensible time to iron, and you shouldn't leave an iron to get on with it while you sleep. During the day, Go costs more than a flat tariff.
 - Octopus describes Go as "the smart EV tariff" and Cosy as "a heat pump tariff", so check whether you qualify, and whether they suit the rest of your household, before choosing one for any single appliance.
 
@@ -97,9 +97,9 @@ Unlike a washing machine or a bread maker, an iron is something you only use whi
 ## How to make it cheaper
 
 1. **Iron less.** Hanging shirts and trousers straight from the wash, on a hanger, cuts down the creases, so there's less to do. Some things don't need ironing at all.
-2. **Iron in batches.** The iron uses a burst of power to heat up from cold. Doing one bigger session a week rather than lots of small ones means fewer warm ups.
-3. **Start with the lowest setting.** Do the delicate, low temperature fabrics first and work up to cottons and linen. An iron heats up quickly but takes a while to cool down, so working the other way means waiting about.
-4. **Use the cheap hours you're awake for.** On Cosy, that's the 1pm to 4pm window. On a flat tariff, it doesn't matter.
+2. **Iron in batches.** Every warm up from cold uses some power, so one bigger session tends to beat lots of small ones.
+3. **Start with the lowest setting.** Do the delicate, low temperature fabrics first and work up to cottons and linen. An iron usually heats up quickly but takes a while to cool down, so working the other way means waiting about.
+4. **Use the cheap hours you're awake for.** On Cosy, that's 1pm to 4pm, or 10pm to midnight. On a flat tariff, it doesn't matter.
 5. **Measure your own.** An energy monitoring plug shows what a session really used, so you can swap your figure into the sum above. Irons draw a lot of power, so check the plug's maximum load on its box or listing is higher than the wattage on your iron's label before you plug one in.
 
 ## Next step
