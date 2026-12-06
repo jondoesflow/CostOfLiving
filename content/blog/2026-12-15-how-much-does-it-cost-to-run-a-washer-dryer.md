@@ -57,7 +57,7 @@ The dehumidifier row needs a fair note. It's doing a second job, pulling damp ou
 
 On a flat tariff, every hour costs the same, so run it whenever suits you.
 
-On a time-of-use tariff, a washer-dryer is awkward, because five hours is longer than most cheap windows. These are the Direct Debit unit rates for Yorkshire from the [Octopus price data](https://api.octopus.energy/v1/products/) on 6 December 2026:
+On a time-of-use tariff, a washer-dryer is awkward, because five hours is as long as or longer than most cheap windows. These are the Direct Debit unit rates for Yorkshire from the [Octopus price data](https://api.octopus.energy/v1/products/) on 6 December 2026:
 
 - **Flexible Octopus (flat):** 25.60p per kWh, any time
 - **Cosy Octopus:** 13.59p from 4am to 7am, 1pm to 4pm and 10pm to midnight; 41.58p from 4pm to 7pm; 27.72p the rest of the time
@@ -97,4 +97,4 @@ That's why the Go night rate isn't in my list of suggestions, even though it's t
 
 ## Next step
 
-Find your price per kWh on your bill or supplier app and multiply it by 3.5 for a full wash and dry, or by 0.8 if you're only washing. If your price changes through the day, the [Plan my evening](/plan-my-evening/) tool fits the washer-dryer and everything else into the cheapest hours on your tariff, so you can pick a start time that's cheap and while you're still up.
+Find your price per kWh on your bill or supplier app and multiply it by 3.5 for a full wash and dry, or by 0.8 if you're only washing. If your price changes through the day, the [Plan my evening](/plan-my-evening/) tool fits the washer-dryer and everything else into the cheapest hours on your tariff, so you can pick a start time that's cheap and falls while you're still up.
