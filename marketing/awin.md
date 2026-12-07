@@ -179,6 +179,9 @@ running-cost page, as the site already covers dehumidifiers. Awin also listed a
 BLUETTI code, EL30MAFF5 (5% off the Elite 30 mini, until 29 Jan 2027); like
 BLUETTI's other codes it waits until the terms are read.
 
+7 December 2026: Swan GIFT ended on 6 Dec at 23:59 UTC and Awin no longer
+lists it, so it came out. No test named it, so none needed changing.
+
 ## Disclosure
 
 Every pick is labelled as an affiliate link wherever it appears, and the
