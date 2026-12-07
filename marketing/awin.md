@@ -99,6 +99,7 @@ including to the UK, so Jon decided on 13 Nov 2026 not to use it (see below).
 | tado UK | 24881 | By 13 Nov 2026 | Not found in email: shown as rejected in Awin's API on 13 Nov 2026 | Not wired in; nothing to change. Reapply later |
 | Heat Holders | 25357 | By 13 Nov 2026 | Not found in email: shown as rejected in Awin's API on 13 Nov 2026 | Not wired in; nothing to change. Reapply later |
 | SMEG | 74372 | 24 Nov 2026 | "Not looking to partner right now" | Not about the site; nothing to fix. Not wired in, so nothing on the site changes. Reapply later |
+| Pro Breeze | 19716 | 7 Dec 2026 | "Unfortunately, we're unable to approve your application at this time" | No reason about the site, so nothing to fix. Not wired in, so nothing on the site changes. Reapply later |
 
 ## Syncing with the Awin API (optional)
 
@@ -181,6 +182,10 @@ BLUETTI's other codes it waits until the terms are read.
 
 7 December 2026: Swan GIFT ended on 6 Dec at 23:59 UTC and Awin no longer
 lists it, so it came out. No test named it, so none needed changing.
+
+7 December 2026 (afternoon): not added: Swan's handheld carpet cleaner at
+£29.99 with a free cleaning solution (7 Dec 10:47 to 31 Dec 23:59 UTC), as the
+site doesn't cover carpet cleaners and it isn't energy-saving kit.
 
 ## Disclosure
 
