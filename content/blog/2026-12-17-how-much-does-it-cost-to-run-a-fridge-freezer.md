@@ -1,6 +1,6 @@
 ---
 title: How much does it cost to run a fridge freezer?
-description: A fridge freezer that uses 250kWh a year costs about £64 a year, or 17p a day, at 25.60p per kWh on 8 December 2026. How to work out yours and cut it.
+description: A fridge freezer that uses 250kWh a year costs about £64 a year, or 18p a day, at 25.60p per kWh on 8 December 2026. How to work out yours and cut it.
 date: 2026-12-17
 keywords: how much does it cost to run a fridge freezer, fridge freezer running cost uk, fridge freezer cost per year, fridge cost per day, how much electricity does a fridge use
 tool: switch
@@ -8,7 +8,7 @@ products: monitor-plug
 draft: false
 ---
 
-Short answer: **take the yearly kWh figure from your fridge freezer's energy label and multiply it by your price per kWh. A model labelled 250kWh a year costs about £64 a year to run, or about 17p a day, at the Flexible Octopus price for Yorkshire on 8 December 2026 (25.60p per kWh).**
+Short answer: **take the yearly kWh figure from your fridge freezer's energy label and multiply it by your price per kWh. A model labelled 250kWh a year costs about £64 a year to run, or about 18p a day, at the Flexible Octopus price for Yorkshire on 8 December 2026 (25.60p per kWh).**
 
 That's the whole sum. A fridge freezer is the one appliance in your kitchen that never gets switched off, so the cost is small each day and steady all year. Here's how to work out yours, what the time of day does to it (not much), and the few things that actually make a difference.
 
@@ -23,7 +23,7 @@ These are made-up label figures to show the sum, not real models. Check the labe
 | Label says | Cost a year at 25.60p | Cost a day |
 |---|---|---|
 | 150kWh a year | £38.40 | about 11p |
-| 250kWh a year | £64.01 | about 17p |
+| 250kWh a year | £64.01 | about 18p |
 | 350kWh a year | £89.61 | about 25p |
 
 Your price per kWh is on your bill or in your supplier's app. The prices above are the Flexible Octopus Direct Debit rates from the [Octopus Energy API](https://api.octopus.energy/v1/products/VAR-22-11-01/) on 8 December 2026. Across the country they ran from 25.36p in the East Midlands to 27.86p in Merseyside and North Wales. At those two ends, the 250kWh fridge freezer costs £63.39 or £69.66 a year, so where you live moves the answer by a few pounds, not tens.
@@ -48,7 +48,7 @@ So a fridge freezer is never the reason to choose a time-of-use tariff. It's one
 
 ## Don't save money by turning it up
 
-The one setting I wouldn't touch to save money is the temperature. The Food Standards Agency says "your fridge should be set between 0 and 5°C" and "your freezer should be around -18°C". It also says fridge dials don't always show the true temperature, and recommends a fridge thermometer, checked once a week ([FSA guidance on GOV.UK](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely)).
+The one setting I wouldn't touch to save money is the temperature. The Food Standards Agency says "your fridge should be set between 0 and 5°C" and "your freezer should be around -18°C". It also recommends a fridge thermometer as the best way to check, and checking once a week ([FSA guidance on GOV.UK](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely)).
 
 Food poisoning costs a lot more than a few pence a week. Keep it cold enough, and save money in the ways below instead.
 
@@ -77,7 +77,7 @@ Every extra appliance that runs all year has its own label figure, and it all ad
 ## The short version
 
 - Yearly kWh on the label × your price per kWh = the yearly cost.
-- 250kWh a year is about £64 a year, or 17p a day, at 25.60p (Flexible Octopus, Yorkshire, 8 December 2026).
+- 250kWh a year is about £64 a year, or 18p a day, at 25.60p (Flexible Octopus, Yorkshire, 8 December 2026).
 - The time of day hardly matters, as you can't move it to cheaper hours.
 - Keep the fridge between 0 and 5°C and the freezer around -18°C. Don't save money by turning it up.
 - Defrost, check the seals, clean the coils and keep the door shut.
