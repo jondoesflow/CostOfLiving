@@ -93,3 +93,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] How much does it cost to use an iron? (habits; tool: when) (2026-12-05: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] How much does it cost to run a washer-dryer? (habits; tool: plan) (2026-12-06: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] How much does it cost to run an immersion heater? (heating; tool: when) (2026-12-07: added when every queued topic was used; the fire safety topic is in open PR #89)
+- [x] How much does it cost to run a fridge freezer? (habits; tool: switch) (2026-12-08: added when every queued topic was used; the fire safety topic is in open PR #89)
