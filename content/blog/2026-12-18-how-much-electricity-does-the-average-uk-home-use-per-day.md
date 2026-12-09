@@ -73,7 +73,7 @@ Then there are the things that change the picture completely. An immersion heate
 
 **Use your bill.** Your annual statement should show how many kWh you used over the last year. Divide it by 365.
 
-**Read the meter twice.** Note the reading one morning, then again the next morning. The difference is your daily usage. Do it on a normal day, not the day you did three loads of washing.
+**Read the meter twice.** Note the reading one morning, then again the next morning. The difference is your daily usage. On Economy 7 or another multi-rate meter there are two readings, one for each rate, so note both each morning and add the two differences together. Do it on a normal day, not the day you did three loads of washing.
 
 When you compare, compare like with like. If you're on Economy 7 with storage heaters, the multi-rate row in the first table is the one that fits you, not the single-rate one. And one cold week tells you less than a whole year.
 
