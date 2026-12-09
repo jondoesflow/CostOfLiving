@@ -52,7 +52,7 @@ The columns are rounded, so they don't always add up to the penny, and the yearl
 
 Two things stand out. First, the standing charge is over £220 a year on its own, so even a very careful household pays a fair bit before boiling a kettle. Second, every extra kWh a day you use, all year round, adds about £93 to the bill at that rate.
 
-The price cap is about to move. Ofgem's [price cap rates page](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges) gives the average Direct Debit electricity price as 26.32p per kWh and 54.83p a day until 31 December, then 32.69p per kWh and 54.77p a day from 1 January to 31 March 2027. At the January rates, a typical day of 6.8 kWh would cost about £2.79 rather than about £2.35. Octopus's price data didn't show a January rate for Flexible Octopus when I checked, so I haven't guessed one.
+The price cap is about to move. Ofgem's [price cap rates page](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges) gives the average Direct Debit electricity price as 26.32p per kWh and 54.83p a day until 31 December, then 32.69p per kWh and 54.77p a day from 1 January to 31 March 2027. At the January rates, a typical day (2,500 kWh a year) would cost about £2.79 rather than about £2.35. Octopus's price data didn't show a January rate for Flexible Octopus when I checked, so I haven't guessed one.
 
 ## What fills up 6.8 kWh
 
@@ -87,4 +87,4 @@ If you've got a smart meter, the other thing to check is your tariff. Half-hourl
 
 ## Next step
 
-Find yesterday's kWh on your in-home display or supplier app and put it next to 6.8. Then, if you can download your half-hourly usage, upload it to [Should I switch?](/should-i-switch/) to see what your own usage would have cost on Agile, Octopus Go and the other tariffs, standing charges included.
+Find yesterday's kWh on your in-home display or supplier app and put it next to 6.8. Then, if you can download your half-hourly usage, load it into [Should I switch?](/should-i-switch/) to see what your own usage would have cost on Agile, Octopus Go and the other tariffs, standing charges included.
