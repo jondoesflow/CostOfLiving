@@ -110,6 +110,12 @@ printable flyer at /cheap-watts-flyer.pdf.
   Angus Housing Association didn't load from the check. Umami referrers not
   checked. Batch 3 still hasn't had a follow-up.
 
+- 10 Dec 2026: no replies from any of the 27 since 7 Dec and no bounces
+  (searched by each organisation's domain, plus Junk). None of the homepages
+  mentions cheapwatts.co.uk; Incommunities, Age UK Wolverhampton and Angus
+  Housing Association didn't load from the check. Umami referrers not checked.
+  Batch 3 still hasn't had a follow-up.
+
 ## Possible next batch
 
 Spares with checked addresses: Kingdom Housing Association (Fife),
