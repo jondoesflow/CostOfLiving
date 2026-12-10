@@ -10,7 +10,7 @@ products: monitor-plug
 
 Short answer: **a kWh (kilowatt hour) is the amount of electricity something rated at 1,000 watts uses in one hour. It's the "unit" your bill charges you for. Under Ofgem's price cap, the average Direct Debit price is 26.32p per kWh until 31 December 2026, rising to 32.69p from 1 January 2027.**
 
-Your own price depends on your supplier, tariff and region. On Flexible Octopus on 10 December 2026, it ran from 25.36p in the East Midlands to 27.86p in Merseyside and North Wales.
+Your own price depends on your supplier, tariff and region. On Flexible Octopus on 10 December 2026, the price per kWh ran from 25.36p in the East Midlands to 27.86p in Merseyside and North Wales.
 
 Once you know what a kWh is, every appliance cost on this site, and on your bill, becomes a simple sum. Here's how it works.
 
@@ -18,7 +18,7 @@ Once you know what a kWh is, every appliance cost on this site, and on your bill
 
 Three terms get mixed up a lot, so it's worth getting them straight.
 
-- **Watts (W)** are how fast something uses electricity while it's on. A heated airer might be about 300W. A kettle or heater is in the thousands.
+- **Watts (W)** are how fast something uses electricity while it's on. A heated airer might be about 300W. A typical electric heater is 2,000W.
 - **Kilowatts (kW)** are just 1,000 watts. A 2,000W heater is a 2kW heater.
 - **Kilowatt hours (kWh)** are how much electricity has actually been used: the power multiplied by the time it was on.
 
