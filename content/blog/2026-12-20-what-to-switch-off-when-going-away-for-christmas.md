@@ -8,7 +8,7 @@ draft: false
 products: switched-extension, schedule-plug
 ---
 
-Short answer: **leave the heating on low and leave the fridge freezer running. Switch off the gadgets that sit on standby, the immersion heater if yours isn't on a timer, and the Christmas lights.** The heating is the one people get wrong, and it's the one that can cost you far more than the bill.
+Short answer: **leave the heating on low and leave the fridge freezer running. Switch off the gadgets that sit on standby, the immersion heater (or its timer), and the Christmas lights.** The heating is the one people get wrong, and it's the one that can cost you far more than the bill.
 
 Most of what's plugged in around your home costs pennies a week. A few things cost more, and one thing you should never switch off in winter, however tempting it is. Here's the list, with what each one costs for a week away.
 
@@ -16,7 +16,7 @@ The prices below use the Flexible Octopus Direct Debit rate for Yorkshire on 11 
 
 ## Leave on: the heating, on low
 
-This is the important one. Turning the heating off completely while the house is empty in December risks frozen pipes, and a burst pipe in an empty house can run for days before anyone notices.
+This is the important one. Turning the heating off completely while the house is empty in December risks frozen pipes, and a burst pipe in an empty house can go unnoticed until someone gets home.
 
 The Met Office's advice is plain: "If you are going away, leave your heating on low." It also suggests getting a neighbour to check inside your home occasionally while you're away, and knowing where your stop tap is so you can turn the water off quickly ([Met Office, frozen or burst pipes](https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/frozen-or-burst-pipes)).
 
@@ -85,7 +85,7 @@ Putting the electric side together, using the figures above:
 | 300 watt light display, six hours a night | about £3.23 | Switch off, or one lamp on a timer |
 | Heating | depends on your home | Leave on low |
 
-So switching off the right things saves a few pounds for a week away, mostly from the immersion heater and the lights. That's worth having. The bigger win is coming home to a warm house with dry ceilings.
+So switching off the right things saves up to about £9.50 for a week away on these examples, mostly from the immersion heater and the lights. That's worth having. The bigger win is coming home to a warm house with dry ceilings.
 
 ## Before you lock the door
 
