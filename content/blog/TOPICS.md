@@ -97,3 +97,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] How much electricity does the average UK home use per day? (billing; tool: switch) (2026-12-09: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] What is a kWh, and how much does one cost in the UK? (billing; tool: when) (2026-12-10: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] Going away for Christmas: what to switch off and what to leave on (seasonal; tool: when) (2026-12-11: added when every queued topic was used; the fire safety topic is in open PR #89)
+- [x] Is electricity cheaper on Christmas Day? (tariffs; tool: when) (2026-12-12: added when every queued topic was used; the fire safety topic is in open PR #89)
