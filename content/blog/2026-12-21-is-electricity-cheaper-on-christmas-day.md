@@ -70,14 +70,14 @@ Cheap Watts uses a typical figure of 4.0 kWh for a full tumble dryer load, over 
 
 The Agile rows are averages, so treat them as estimates. Your own dryer may use more or less than 4 kWh, and the energy label or a monitoring plug will tell you.
 
-The lesson is the same one the weekend data taught. On Agile, the time of day mattered far more than the date: moving that Christmas Day load out of the teatime peak and into the cheapest daytime slot saved 67p. Moving it from a normal December weekday to Christmas Day saved almost nothing.
+The lesson is the same one the weekend data taught. On Agile, the time of day mattered far more than the date: moving that Christmas Day load out of the teatime peak and into the cheapest daytime slot saved 67p. Moving it from a normal December weekday to Christmas Day made almost no difference.
 
 ## So should you save the washing for a bank holiday?
 
-1. **On a flat tariff:** no. Christmas Day, Boxing Day and New Year's Day cost the same as any other day until 31 December. From 1 January 2027 they all cost more, if you're on a default tariff.
+1. **On a flat tariff:** no. Christmas Day and Boxing Day cost the same as any other day. From New Year's Day 2027, every day costs more if you're on a default tariff.
 2. **On Go, Cosy or another fixed time-of-use tariff:** use the cheap hours as you would on any other day. The calendar doesn't change them.
 3. **On Agile or another dynamic tariff:** check the next day's prices each afternoon rather than assuming. Last year, New Year's Day was the one worth waiting for, but there's no guarantee it will be again. Keep big loads out of 4pm to 7pm, Christmas or not.
-4. **Whatever you're on:** run the washer and dryer while you're up and about. [Electrical Safety First](https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/kitchen-appliances/tumble-dryers/) advises: "Although electricity costs can be cheaper at night, it's best to avoid running your tumble dryer overnight if possible."
+4. **Whatever you're on:** run the tumble dryer while you're up and about. [Electrical Safety First](https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/kitchen-appliances/tumble-dryers/) advises: "Although electricity costs can be cheaper at night, it's best to avoid running your tumble dryer overnight if possible."
 
 ## Next step
 
