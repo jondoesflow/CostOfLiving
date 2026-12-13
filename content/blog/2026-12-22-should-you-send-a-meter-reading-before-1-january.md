@@ -26,18 +26,18 @@ Your supplier's own rates will be a little different. On the same day, Octopus's
 
 Here's the problem. If you don't send a reading, your supplier still has to decide how much of your usage happened before the change and how much after. Citizens Advice puts it simply: [if you don't send them readings, they'll estimate your usage](https://www.citizensadvice.org.uk/consumer/energy/energy-supply/your-energy-meter/how-to-read-your-energy-meter/). A reading taken on the day replaces that guess with your real number.
 
-British Gas says the same thing in its [guide to sending readings](https://www.britishgas.co.uk/energy/guides/when-to-send-meter-readings.html): submit them before energy price changes "so you're only charged for the energy you use."
+British Gas is clear about it in its [guide to sending readings](https://www.britishgas.co.uk/energy/guides/when-to-send-meter-readings.html): submit them before energy price changes "so you're only charged for the energy you use."
 
 ## How much is at stake?
 
 Not a fortune, but it isn't nothing either, and it's five minutes' work.
 
-Here's a worked example. It uses Ofgem's typical usage of 2,500 kWh of electricity and 9,500 kWh of gas a year, spread evenly across the year, which is my simplification. Real December gas use is higher than average, so treat the gas figures as on the low side.
+Here's a worked example. It uses Ofgem's [typical usage](https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf) of 2,500 kWh of electricity and 9,500 kWh of gas a year, spread evenly across the year, which is my simplification. Real December gas use is higher than average, so treat the gas figures as on the low side.
 
 | If this much December use got billed at January rates | Electricity | Gas | Extra cost |
 | --- | --- | --- | --- |
-| One week (about 48 kWh electricity, 182 kWh gas) | £3.05 | £5.45 | **£8.50** |
-| A whole month (about 212 kWh electricity, 807 kWh gas) | £13.53 | £24.12 | **£37.65** |
+| One week (about 48 kWh electricity, 182 kWh gas) | £3.05 | £5.45 | £8.50 |
+| A whole month (about 212 kWh electricity, 807 kWh gas) | £13.53 | £24.12 | £37.65 |
 
 The extra cost is the kWh multiplied by the rise in the unit rate: 6.37p for electricity and 2.99p for gas, using Ofgem's averages above.
 
@@ -74,7 +74,7 @@ If you forget, don't panic. British Gas says its customers can send readings up 
 
 Citizens Advice has [a guide to every common meter type](https://www.citizensadvice.org.uk/consumer/energy/energy-supply/your-energy-meter/how-to-read-your-energy-meter/). The short version:
 
-1. **Standard digital meter:** write down the first five numbers from left to right. Ignore anything in red.
+1. **Standard digital meter:** write down the first five numbers from left to right (four on an older imperial gas meter). Ignore anything in red.
 2. **Economy 7 or two-rate meter:** there are two readings, and you need to send both. Citizens Advice says the top row, labelled "low" or "night", is your cheaper electricity.
 3. **Dial meter:** read the first five dials for electricity or four for gas, left to right. If a pointer sits between two numbers, write down the lower one.
 4. **Gas and electricity:** read both. They're separate meters with separate readings.
@@ -83,7 +83,7 @@ Then send the readings through your supplier's app, website or phone line.
 
 My own habit: take a photo of each meter with the date showing. It costs nothing, and if a bill comes out wrong in February you've got proof of exactly what the meter said on the day. I go through what to do with that proof in [estimated bills and direct debits](/blog/estimated-bills-direct-debits-how-to-check-and-challenge/).
 
-If you can't easily get to your meter, because it's high up, in a locked cupboard or you have mobility problems, Citizens Advice says to ask your supplier for extra help. That's also a good moment to look at the [Priority Services Register](/blog/priority-services-register-who-can-join/).
+If you can't easily get to your meter (it's high up, say, or you have mobility problems), Citizens Advice says your supplier might be able to give you extra help. That's also a good moment to look at the [Priority Services Register](/blog/priority-services-register-who-can-join/).
 
 ## While you're there
 
@@ -93,4 +93,4 @@ Then multiply that by your new unit rate and add the standing charge for 31 days
 
 ## Next step
 
-Put a reminder in your phone for 31 December: "read the meters". Before then, if you're on a default tariff and wondering whether to move, the [Should I switch? tool](/should-i-switch/) compares electricity tariffs against your own smart meter data, so you can see what the January rates mean for your home rather than for the national average.
+Put a reminder in your phone for 31 December: "read the meters". Before then, if you're on a default tariff with a smart meter and wondering whether to move, the [Should I switch? tool](/should-i-switch/) compares electricity tariffs against your own smart meter data, so you can see what the January rates mean for your home rather than for the national average.
