@@ -51,11 +51,11 @@ Here's a real comparison using Octopus's [public price data](https://api.octopus
 | --- | --- | --- | --- |
 | Flexible Octopus | Standard variable, one price all day | 26.60p per kWh, all day | 41.39p |
 | Octopus Go | Time of use | 9.40p per kWh from 00:30 to 05:30, 34.53p per kWh the rest of the day | 42.29p |
-| Agile Octopus | Time of use, half-hourly prices | Changes every half hour: from 21.83p to 44.88p per kWh on 14 December | Not compared here |
+| Agile Octopus | Time of use, half-hourly prices | Changes every half hour: from 21.83p to 44.88p per kWh between midnight and 11pm on 14 December | Not compared here |
 
 So on Octopus Go, every kWh you move into the five cheap hours costs 17.20p less than on Flexible Octopus. But every kWh you use outside those hours costs 7.93p more. Octopus describes Go as "the smart EV tariff", and it makes most sense if you can put a lot of your electricity into the night, such as charging an electric car.
 
-On Agile, the cheapest half hour on 14 December was 03:30 to 04:00 and the dearest was 16:00 to 16:30, right in the teatime peak. That's typical: cheap in the small hours, expensive when everyone gets home.
+On Agile, of the prices published for 14 December by that morning, the cheapest half hour was 03:30 to 04:00 and the dearest was 16:00 to 16:30, right in the teatime peak. That's typical: cheap in the small hours, expensive when everyone gets home.
 
 Those swings are exactly why a smart meter matters for these tariffs. An old meter can't tell when you used your electricity, only how much.
 
