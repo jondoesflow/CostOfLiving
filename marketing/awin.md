@@ -187,6 +187,13 @@ lists it, so it came out. No test named it, so none needed changing.
 £29.99 with a free cleaning solution (7 Dec 10:47 to 31 Dec 23:59 UTC), as the
 site doesn't cover carpet cleaners and it isn't energy-saving kit.
 
+14 December 2026 (evening): added two more GIFT codes, both 20% off selected
+items in Christmas gifting ranges that include slow cookers and an air fryer:
+Swan GIFT (14 Dec 18:23 to 20 Dec 23:59 UTC, full-price orders over £39.99) and
+Tower GIFT (19 Dec 00:01 to 22 Dec 23:59 UTC), which follows on from the Tower
+GIFT offer ending on 18 Dec. On /offers/ only, like the earlier GIFT codes; the
+Tower one stays hidden until it starts.
+
 ## Disclosure
 
 Every pick is labelled as an affiliate link wherever it appears, and the
