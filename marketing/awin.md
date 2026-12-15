@@ -197,9 +197,11 @@ Tower one stays hidden until it starts.
 15 December 2026: added two upcoming Tower codes, both on almost everything for
 orders over £49.99 (excluding sale, clearance, microwaves and spares): BOXING,
 25% off (24 Dec 00:01 to 27 Dec 23:59 UTC), and NEWYEAR, 22% off (30 Dec 00:01
-to 10 Jan 23:59 UTC). Like Tower BLACKFRIDAY, they go on /offers/, the air
-fryers and slow cookers gift page and the air fryer running-cost page, and stay
-hidden until they start. Both landing pages load.
+to 10 Jan 23:59 UTC). On /offers/ only, and hidden until they start. Unlike
+BLACKFRIDAY they stay off the air fryer gift and running-cost pages: on 15 Dec
+three of the five Tower picks there were on sale (which the codes exclude) and
+the other two each cost under £49.99, so a reader there could assume a code
+covers a pick when it doesn't. Both landing pages load.
 
 ## Disclosure
 

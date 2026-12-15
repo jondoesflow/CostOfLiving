@@ -39,7 +39,7 @@ export const OFFERS = [
     code: "BOXING",
     url: "https://www.towerhousewares.co.uk/pages/boxing-day-sale",
     starts: "2026-12-24T00:01:00Z", ends: "2026-12-27T23:59:00Z",
-    places: ["offers", "gifts:air-fryers-slow-cookers", "cost:airfryer"],
+    places: ["offers"],
     checked: "2026-12-15",
   },
   {
@@ -49,7 +49,7 @@ export const OFFERS = [
     code: "NEWYEAR",
     url: "https://www.towerhousewares.co.uk/pages/new-year-sale",
     starts: "2026-12-30T00:01:00Z", ends: "2027-01-10T23:59:00Z",
-    places: ["offers", "gifts:air-fryers-slow-cookers", "cost:airfryer"],
+    places: ["offers"],
     checked: "2026-12-15",
   },
   {
