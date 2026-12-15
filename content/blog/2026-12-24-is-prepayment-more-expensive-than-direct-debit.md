@@ -77,7 +77,7 @@ Usually, yes. Citizens Advice explains how on its [switching from prepayment pag
 
 - If you have a **smart meter in prepayment mode**, you can ask your supplier to change it so you pay by credit.
 - If you have an **older, non-smart prepayment meter**, you can ask for it to be replaced with a smart meter. You won't have to pay for the installation.
-- Your supplier will ask you to **pass a credit check or pay a deposit**. Citizens Advice says the deposit is usually between £150 and £300, though it could be more.
+- Your supplier may ask you to **pass a credit check or pay a deposit**. Citizens Advice says the deposit is usually between £150 and £300, though it could be more.
 - Your supplier usually **won't switch you while you owe it money**. But if prepayment isn't safe or practical for you, tell them, even if you're in debt.
 
 Given the numbers above, I wouldn't move to Direct Debit to save money on a standard variable tariff, because you'd pay slightly more per unit. Move if the way prepayment works is the problem: if you're struggling to top up, can't get to the meter, or want winter spread across the year.
@@ -93,7 +93,7 @@ Everything above is about standard variable tariffs, the ones the price cap cove
 - From 1 January 2027, Ofgem's typical yearly cap is £2,108 on prepayment, £2,166 on Direct Debit and £2,328 on standard credit.
 - On Octopus's London tariff, prepayment electricity is about 1p per kWh cheaper than Direct Debit, with the same standing charge.
 - The catches are topping up first, no spreading of winter costs, and standing charges that build up when you're out of credit.
-- You can usually switch to credit, but expect a credit check or a deposit. Suppliers usually won't switch you while you owe them money, unless prepayment isn't safe or practical for you.
+- You can usually switch to credit, but you may need to pass a credit check or pay a deposit. Suppliers usually won't switch you while you owe them money, unless prepayment isn't safe or practical for you.
 
 ## Next step
 
