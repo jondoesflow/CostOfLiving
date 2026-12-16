@@ -38,13 +38,13 @@ These are worked examples for a range of label figures, not measurements of part
 | 150 kWh/1000h | 150W | 3.8p | 38p | £70.32 |
 | 200 kWh/1000h | 200W | 5.1p | 51p | £93.76 |
 
-So a whole day of Christmas films costs pence, not pounds. Over a year it adds up to something worth knowing about, especially with a big set that's on most evenings, but it's a long way behind the heating, the oven or a tumble dryer.
+So a whole day of Christmas films costs pence, not pounds. Over a year it adds up to something worth knowing about, especially with a big set that's on most evenings. For scale, the typical figures Cheap Watts uses are 1.5 kWh for an hour of the electric oven and 4 kWh for a tumble dryer load, against about 0.1 kWh for an hour of a 100W TV.
 
 If your price per kWh is different, swap it into the sum. It's on your bill or in your supplier app.
 
 ## Standby: smaller than it used to be
 
-The same rules put a cap on what a TV can draw when it's switched off with the remote. Under [the UK's ecodesign rules for electronic displays](https://www.legislation.gov.uk/eur/2019/2021/annex/II), standby mode can't go above 0.5W and networked standby (where the TV stays connected so it can wake from your phone, say) can't go above 2W, with small allowances on top for extra features.
+The same rules put a cap on what a TV can draw when it's switched off with the remote. Under [the UK's ecodesign rules for electronic displays](https://www.legislation.gov.uk/eur/2019/2021/annex/II), standby mode has a base limit of 0.5W and networked standby (where the TV stays connected so it can wake from your phone, say) a base limit of 2W. Extra features, when a set has them and they're switched on, earn allowances on top: up to 2.2W in total for standby and 7.7W for networked standby.
 
 Here's what those limits would cost if a TV sat in standby every hour of the year:
 
@@ -52,8 +52,9 @@ Here's what those limits would cost if a TV sat in standby every hour of the yea
 |---|---|---|
 | 0.5W | 4.38 kWh | £1.41 |
 | 2W | 17.52 kWh | £5.63 |
+| 7.7W | 67.45 kWh | £21.66 |
 
-That's the most a set meeting those limits should draw, and yours may well use less. The real hours are lower too, because nobody's TV is in standby while they're watching it.
+The 0.5W and 2W rows are the base limits. A set with every extra feature switched on can be allowed up to the 7.7W row, and that's no longer small change. Yours may well use much less, and a plug-in monitor will tell you which it is. The real hours are lower too, because nobody's TV is in standby while they're watching it.
 
 The same rules also require TVs to switch themselves into standby within 4 hours of the last time anyone touched the remote or a button, with that setting turned on as the TV leaves the factory. TVs have to put up a warning first, so if yours flashes up a message after a long afternoon without anyone touching the remote, that's why. It saves you paying for a TV playing to an empty room after everyone's nodded off.
 
@@ -69,7 +70,7 @@ Before you turn everything off at the wall, check the instructions for anything 
 
 On a flat tariff, no. You pay the same per kWh whenever you watch.
 
-On a time-of-use tariff, it can, a little. Evening viewing often lands in the dearer hours, such as the 4pm to 7pm peak on Cosy Octopus, but at roughly 0.1 kWh an hour, even a big swing in price only moves the cost by a penny or two an hour. A TV isn't something to plan your evening around. Save that effort for the big users: the washing machine, the dishwasher, the tumble dryer. The [Cheap Watts price checker](/) shows which hours are cheapest on your tariff for those.
+On a time-of-use tariff, it can, a little. On Cosy Octopus in Yorkshire on 16 December 2026, the 4pm to 7pm peak was 49.76p per kWh and the cheapest hours were 16.27p. For a 100W TV that's about 5p an hour at peak against under 2p in the cheap hours, so about 3.3p an hour between them. For a 200W set, about 6.7p. Worth knowing, but a TV still isn't something to plan your evening around. Save that effort for the big users: the washing machine, the dishwasher, the tumble dryer. The [Cheap Watts price checker](/) shows which hours are cheapest on your tariff for those.
 
 ## How to keep the cost down
 
