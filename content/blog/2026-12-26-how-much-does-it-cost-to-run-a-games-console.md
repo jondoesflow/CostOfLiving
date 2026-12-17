@@ -10,7 +10,7 @@ products: monitor-plug, switched-extension
 
 Short answer: **a few pence an hour. Sony's own tests put a current PS5 at about 216 watts while playing PS5 games. At the Flexible Octopus Direct Debit rate for Yorkshire, checked on 17 December 2026, that's about 5.5p an hour, or 33p for a six-hour Boxing Day session. An Xbox Series X averages less, and a Nintendo Switch 2 costs well under a penny an hour.**
 
-If a new console turned up yesterday, here's what it'll add to the bill, why the price rise on 1 January matters more than the console you picked, and what the rest mode settings cost while it sits under the telly.
+If a new console turned up yesterday, here's what it'll add to the bill, what the 1 January price rise does to that, and what the rest mode settings cost while it sits under the telly.
 
 ## The prices I used
 
@@ -43,9 +43,9 @@ To turn watts into a cost, divide by 1,000 to get kWh per hour, then multiply by
 | Xbox Series S, average game | 61W | 1.6p | 9p | 2.0p |
 | Nintendo Switch 2, TV mode | 19W | 0.5p | 3p | 0.6p |
 
-The PS5 and Xbox figures aren't measured the same way. Sony's are lab tests of three demanding PS5 games. Microsoft's are an average of everything people actually play. So I wouldn't read the table as proof that a Series X costs half as much as a PS5. Both sit in the same range as a mid-sized TV, which I'd count as cheap for an evening's entertainment.
+The PS5 and Xbox figures aren't measured the same way. Sony's are lab tests of three PS5 games. Microsoft's are an average of everything people actually play. So I wouldn't read the table as proof that a Series X costs half as much as a PS5.
 
-Remember the TV or monitor is extra. A console doesn't do much without a screen, and a big TV can draw about as much as the console does.
+Remember the TV or monitor is extra. A console doesn't do much without a screen, and the screen's energy label tells you roughly how many watts it draws.
 
 ## What a year of gaming adds up to
 
@@ -58,7 +58,7 @@ Here's two hours a day, every day, for a year, at the January rate of 32.11p per
 | Xbox Series S, average game | 44.5 kWh | £14.30 |
 | Nintendo Switch 2, TV mode | 13.9 kWh | £4.45 |
 
-Nintendo's own estimate for the Switch 2 is 14 kWh a year, which matches. For scale, the typical figures Cheap Watts uses put a tumble dryer at 4 kWh a load. So a year of daily PS5 sessions uses about the same electricity as 39 tumble dryer loads, less than a year of drying three loads a week.
+Nintendo's own estimate for the Switch 2 is 14 kWh a year, which matches. For scale, the typical figures Cheap Watts uses put a tumble dryer at 4 kWh a load. So a year of daily PS5 sessions uses about the same electricity as 39 tumble dryer loads, or about a quarter of a year of drying three loads a week.
 
 ## Rest mode, sleep and standby
 
