@@ -55,7 +55,7 @@ export const OFFERS = [
   {
     id: 4212626, mid: 16860, retailer: "Swan",
     title: "25% off full-price Swan items when you spend £39.99 or more",
-    detail: "Swan's Boxing Day code for eligible full-price items. Excludes microwaves, refrigeration, spares and clearance.",
+    detail: "Swan's Boxing Day code for eligible full-price items. Excludes microwaves, refrigeration, spares, clearance and some other lines (see Swan's terms).",
     code: "BOXING",
     url: "https://shop.swan-brand.co.uk/pages/boxing-day-sale",
     starts: "2026-12-24T00:01:00Z", ends: "2026-12-27T23:59:00Z",

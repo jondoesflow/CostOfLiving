@@ -204,12 +204,13 @@ the other two each cost under £49.99, so a reader there could assume a code
 covers a pick when it doesn't. Both landing pages load.
 
 17 December 2026: added Swan's matching codes, both on eligible full-price
-items when you spend £39.99 or more (excluding microwaves, refrigeration,
-spares and clearance): BOXING, 25% off (24 Dec 00:01 to 27 Dec 23:59 UTC), and
-NEWYEAR, 21% off (30 Dec 00:01 to 10 Jan 23:59 UTC). On /offers/ only and
-hidden until they start, for the same reason as Tower's: the codes exclude
-sale items and the Swan picks on the gift and cost pages weren't checked
-against them. Both landing pages load.
+items when you spend £39.99 or more: BOXING, 25% off (24 Dec 00:01 to 27 Dec
+23:59 UTC; excludes "NPP", microwaves, refrigeration, spares and clearance, so
+the site says "some other lines" rather than guess what NPP means), and
+NEWYEAR, 21% off (30 Dec 00:01 to 10 Jan 23:59 UTC; excludes items on sale,
+microwaves, refrigeration, spares and clearance). On /offers/ only and hidden
+until they start: the codes exclude sale items and the Swan picks on the gift
+and cost pages weren't checked against them. Both landing pages load.
 
 ## Disclosure
 
