@@ -5,10 +5,10 @@ date: 2026-12-27
 keywords: why is my electricity bill so high in winter, electricity bill higher in winter, why has my electricity bill gone up, high electricity bill december, electricity bill january 2027
 tool: when
 draft: false
-products: monitor-plug, blanket
+products: monitor-plug, blanket, airer
 ---
 
-Short answer: **your electricity bill is higher in winter because you use more of it, mostly on things that make heat. Electric heaters, tumble dryers, dehumidifiers and longer evenings with the lights on all add kWh. On top of that, the price of each kWh goes up on 1 January 2027 when the new price cap starts.**
+Short answer: **your electricity bill is higher in winter because you use more of it, mostly on things that make heat. Electric heaters, tumble dryers, dehumidifiers and longer evenings with the lights on all add kWh. On top of that, the price of each kWh goes up on 1 January 2027 when the new price cap starts, if you're on a standard variable tariff.**
 
 So there are two separate things going on: how much you use, and what you pay for each unit. It's worth pulling them apart, because only one of them is yours to fix.
 
@@ -24,7 +24,7 @@ For a sense of scale, Ofgem's typical figure for a home on a standard single-rat
 
 Anything that makes heat uses far more electricity than anything with a motor or a screen. In winter, more of those things come on.
 
-Here are the typical figures Cheap Watts uses across the site, priced on Flexible Octopus in Yorkshire, paid by Direct Debit, from [Octopus's public price data](https://api.octopus.energy/v1/products/VAR-22-11-01/) on 18 December 2026: 25.60p per kWh (25.6028p before rounding, which the sums use).
+Here are the typical figures Cheap Watts uses across the site, priced on Flexible Octopus in Yorkshire, paid by Direct Debit, from [Octopus's public price data](https://api.octopus.energy/v1/products/VAR-22-11-01/) on 18 December 2026: 25.60p per kWh (25.6028p before rounding, which the sums use), and 32.11p (32.1083p) from 1 January.
 
 | Winter extra | Typical use | kWh a week | Cost a week now | Cost a week from 1 January |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ None of these are worth giving up. The point is that a December bill being highe
 
 This is the part you can't do much about by changing habits. Ofgem's [price cap rates page](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges), checked on 18 December 2026, gives the average Direct Debit electricity price as 26.32p per kWh and 54.83p a day until 31 December, then 32.69p per kWh and 54.77p a day from 1 January to 31 March 2027. The same page says there is no VAT on electricity from 1 October 2026 to 30 June 2027.
 
-Octopus has now published its January price for Flexible Octopus in Yorkshire: 32.11p per kWh (32.1083p) and a standing charge of 60.56p a day, down from 60.89p. That's about 25% more for every kWh, while the standing charge barely moves.
+Octopus has now published its January price for Flexible Octopus in Yorkshire: 32.11p per kWh (32.1083p) and a standing charge of 60.56p a day, down from 60.89p. That's about 25% more for every kWh, while the standing charge barely moves. If you're on a fixed tariff, your unit rate stays as it is until the deal ends.
 
 Here's what that does to a typical home using 2,500 kWh a year, on those Yorkshire prices:
 
@@ -70,11 +70,11 @@ For the full detail of the new cap, including gas, see [the January 2027 price c
 
 Sometimes the bill is high because of how it was worked out rather than what you used. Three things are worth checking:
 
-**Is it estimated?** If your supplier hasn't had a reading for a while, it guesses. A guess based on summer usage can be too low for months, and then a real reading arrives and the bill catches up all at once. That catch-up often lands in winter. I went through how to spot this and what to do in [how to check and challenge estimated bills and direct debits](/blog/estimated-bills-direct-debits-how-to-check-and-challenge/).
+**Is it estimated?** If your supplier hasn't had a reading for a while, it guesses. A guess based on summer usage can be too low for months, and then a real reading arrives and the bill catches up all at once. I went through how to spot this and what to do in [how to check and challenge estimated bills and direct debits](/blog/estimated-bills-direct-debits-how-to-check-and-challenge/).
 
-**Has your Direct Debit changed?** Many suppliers spread the cost over the year, so you pay a bit more than you use in summer and a bit less in winter. If the Direct Debit was set too low, the account goes into debt over the winter and the payment goes up.
+**Has your Direct Debit changed?** A Direct Debit is usually set to spread the cost over the year, so you pay a bit more than you use in summer and a bit less in winter. If it was set too low, the account can build up debt and the supplier may put the payment up. [Citizens Advice explains how to check and challenge a Direct Debit increase](https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/energy-supplier-has-increased-your-direct-debit/), including asking which meter readings it was based on.
 
-**Has your tariff changed?** If a fixed deal ended, you'll usually have rolled onto a standard variable tariff. That alone can explain a jump.
+**Has your tariff changed?** When a fixed deal ends and you do nothing, you'll usually be moved onto your supplier's standard variable tariff, as I explained in [the rules on switching supplier](/blog/switching-energy-supplier-rules-exit-fees-how-long/). That alone can explain a jump.
 
 ## How to bring it down
 
