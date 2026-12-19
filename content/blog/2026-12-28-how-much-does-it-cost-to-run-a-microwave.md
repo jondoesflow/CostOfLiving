@@ -8,16 +8,16 @@ draft: false
 products: monitor-plug
 ---
 
-Short answer: **about half a penny a minute. A typical 800W microwave draws around 1,200W from the socket, so five minutes uses 0.1 kWh. At the Flexible Octopus Direct Debit rate for Yorkshire, checked on 19 December 2026, that's about 2.6p, rising to about 3.2p when the new price cap starts on 1 January.**
+Short answer: **about half a penny a minute. An 800W microwave like Sharp's R-270 draws 1,200W from the socket, so five minutes uses 0.1 kWh. At the Flexible Octopus Direct Debit rate for Yorkshire, checked on 19 December 2026, that's about 2.6p, rising to about 3.2p from 1 January.**
 
 If you've got a fridge full of leftovers this week, that's good news. Here's how to work out the figure for your own microwave, what common jobs cost, and how it stacks up against the oven.
 
 ## The prices I used
 
-All the costs below use the Flexible Octopus Direct Debit rate for Yorkshire from the [Octopus price data](https://api.octopus.energy/v1/products/VAR-22-11-01/), checked on 19 December 2026:
+All the costs below use the Flexible Octopus Direct Debit rate for Yorkshire from the [Octopus price data](https://api.octopus.energy/v1/products/VAR-22-11-01/electricity-tariffs/E-1R-VAR-22-11-01-M/standard-unit-rates/), checked on 19 December 2026:
 
-- **25.60p per kWh** until 31 December 2026
-- **32.11p per kWh** from 1 January 2027, when the new price cap starts
+- 25.60p per kWh until 31 December 2026
+- 32.11p per kWh from 1 January 2027, when the new price cap starts (I explained the change in [the January 2027 price cap](/blog/january-2027-price-cap-what-it-means-for-your-bill/))
 
 Your own rate will be a bit different depending on where you live and how you pay. It's on your bill or in your supplier app, and you can swap it into any of the sums here.
 
@@ -68,7 +68,7 @@ For scale, the typical figures Cheap Watts uses put a tumble dryer at 4 kWh a lo
 
 The microwave is cheap to run because it's on for minutes, not because it's low powered. At around 1,200W it isn't a small appliance. It just doesn't stay on for long, and it doesn't have to heat up a whole oven first.
 
-Here's the comparison using the typical figures from the [Cheap Watts appliance list](/), which put an electric oven at 1.5 kWh for an hour at 200°C and an air fryer at 0.5 kWh for 30 minutes:
+Here's the comparison using the typical figures from the [Cheap Watts running cost pages](/cost-to-run/), which put an electric oven at 1.5 kWh for an hour at 200°C and an air fryer at 0.5 kWh for 30 minutes:
 
 | Appliance and time | Electricity | Cost at 25.60p | Cost at 32.11p |
 |---|---|---|---|
@@ -96,7 +96,7 @@ If you never use the clock, switching the microwave off at the wall saves whatev
 
 On a flat tariff, no. Every minute costs the same.
 
-On a time-of-use tariff, barely. A five-minute ready meal is 0.1 kWh, so even a big gap between peak and off-peak rates comes to a penny or two. Nobody should eat dinner at midnight to save that. Save the planning for the washing, the dishwasher and the car, where the [Cheap Watts price checker](/) shows you the cheapest hours on your tariff.
+On a time-of-use tariff, barely. A five-minute ready meal is 0.1 kWh, so a 20p gap between peak and off-peak rates comes to 2p. Nobody should eat dinner at midnight to save that. Save the planning for the washing, the dishwasher and the car, where the [Cheap Watts price checker](/) shows you the cheapest hours on your tariff.
 
 ## How to keep the cost down
 
@@ -108,4 +108,4 @@ On a time-of-use tariff, barely. A five-minute ready meal is 0.1 kWh, so even a 
 
 ## Next step
 
-Find the power consumption figure on your microwave's rating plate or in its manual, divide by 1,000, and multiply by your price per kWh. That's your cost for an hour. Divide by 60 and you've got the cost per minute, which for most microwaves will be well under a penny.
+Find the power consumption figure on your microwave's rating plate or in its manual, divide by 1,000, and multiply by your price per kWh. That's your cost for an hour. Divide by 60 and you've got the cost per minute. For a 1,200W model, that's about half a penny now and 0.6p from January.
