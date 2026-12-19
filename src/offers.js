@@ -13,16 +13,6 @@ import { awinUrl } from "./products.js";
 
 export const OFFERS = [
   {
-    id: 4193327, mid: 20823, retailer: "Tower",
-    title: "20% off selected Tower Christmas gifts",
-    detail: "Tower's code for selected products in its Christmas gifting range, which includes some of its slow cookers and an air fryer.",
-    code: "GIFT",
-    url: "https://www.towerhousewares.co.uk/products/gifting",
-    starts: "2026-12-01T00:01:00Z", ends: "2026-12-18T23:59:00Z",
-    places: ["offers"],
-    checked: "2026-11-30",
-  },
-  {
     id: 4208676, mid: 20823, retailer: "Tower",
     title: "20% off selected Tower Christmas gifts",
     detail: "Tower's code for selected products in its Christmas gifting range, which includes some of its slow cookers and an air fryer.",

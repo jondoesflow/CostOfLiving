@@ -212,6 +212,11 @@ microwaves, refrigeration, spares and clearance). On /offers/ only and hidden
 until they start: the codes exclude sale items and the Swan picks on the gift
 and cost pages weren't checked against them. Both landing pages load.
 
+19 December 2026: the first Tower GIFT code (4193327) ended on 18 Dec at 23:59
+UTC and Awin no longer lists it, so it came out. No test named it. The second
+Tower GIFT code (4208676, 19 to 22 Dec) started today; Tower's gifting page
+still includes slow cookers and air fryers, so its wording stands.
+
 ## Disclosure
 
 Every pick is labelled as an affiliate link wherever it appears, and the
