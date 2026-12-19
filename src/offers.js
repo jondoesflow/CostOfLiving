@@ -20,7 +20,7 @@ export const OFFERS = [
     url: "https://www.towerhousewares.co.uk/products/gifting",
     starts: "2026-12-19T00:01:00Z", ends: "2026-12-22T23:59:00Z",
     places: ["offers"],
-    checked: "2026-12-14",
+    checked: "2026-12-19",
   },
   {
     id: 4209511, mid: 20823, retailer: "Tower",
