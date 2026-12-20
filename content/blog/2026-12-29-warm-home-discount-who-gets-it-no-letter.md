@@ -44,7 +44,7 @@ The qualifying benefits are:
 
 GOV.UK calls this group the "core group". The date matters: it's what you were getting on 23 August 2026, not today. If you only started claiming in the autumn, you may have missed this year's cut-off.
 
-The name on the bill catches people out too. If the account is in the name of someone who has moved out, or a landlord, the match may fail. That's worth fixing with your supplier anyway.
+The name on the bill matters too. GOV.UK says your name, or your partner's, must be on the electricity bill. If the account is in someone else's name, such as a landlord or someone who has moved out, talk to your supplier.
 
 ## Who qualifies in Scotland
 
@@ -74,7 +74,7 @@ Most people in England and Wales, and the core group in Scotland, never need to 
 - **You're eligible.** You don't need to do anything. Your supplier applies the £150 by 31 March 2027.
 - **You might be eligible, but they need more information.** Call the helpline by 26 February 2027 to confirm your details.
 
-So if your letter asks you to call, don't put it in the pile. Miss 26 February and you can miss the discount.
+So if your letter asks you to call, don't put it in the pile. Don't leave it past 26 February.
 
 ## If you haven't had a letter
 
@@ -101,16 +101,16 @@ At that unit rate, £150 buys about **453 kWh** of electricity. Using the typica
 | Electric heater, 2kW for two hours | 4.0 kWh | about 113 sessions |
 | Washing machine, 40°C wash | 0.8 kWh | about 567 washes |
 
-Or, put another way, it would cover the London standing charge for about 363 days. It's a worked example, not a promise: your rates depend on your region, your supplier and how you pay, and the current price cap period ends on 31 March 2027.
+Or, put another way, it would cover the London standing charge for about 363 days. It's a worked example, not a promise: your rates depend on your region, your supplier and how you pay, and these rates are for the January to March price cap period, which ends on 31 March 2027.
 
-That's not nothing in a winter where the [January price cap](/blog/january-2027-price-cap-what-it-means-for-your-bill/) has gone up. It doesn't change your unit rate, though, so the usual habits still count.
+That's not nothing in a winter where the [January price cap](/blog/january-2027-price-cap-what-it-means-for-your-bill/) goes up on 1 January. It doesn't change your unit rate, though, so the usual habits still count.
 
 ## The short version
 
 - The Warm Home Discount is £150 off your electricity bill, paid by your supplier, not to you.
-- In England and Wales, you qualify if on 23 August 2026 you or your partner got Universal Credit, Housing Benefit, income-related ESA or Pension Credit, your name or theirs was on the bill, and your supplier is in the scheme.
+- In England and Wales, you may qualify if on 23 August 2026 you or your partner got Universal Credit, Housing Benefit, income-related ESA or Pension Credit, your name or theirs was on the bill, and your supplier is in the scheme.
 - In Scotland, some people get it automatically and others must apply to their supplier, which has limited places.
-- Letters go out until early January 2027. No letter by then? Call 0800 030 9322 before 26 February 2027.
+- Letters go out until early January 2027. No letter by then? Call 0800 030 9322 before 26 February 2027 (in Scotland, if you applied to your supplier, ask them instead).
 - Suppliers apply the discount by 31 March 2027.
 
 ## Next step
