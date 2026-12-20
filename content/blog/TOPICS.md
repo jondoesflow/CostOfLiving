@@ -105,3 +105,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] How much does it cost to run a games console? (habits; tool: when) (2026-12-17: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] Why is my electricity bill so high in winter? (billing; tool: when) (2026-12-18: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] How much does it cost to run a microwave? (habits; tool: when) (2026-12-19: added when every queued topic was used; the fire safety topic is in open PR #89)
+- [x] Warm Home Discount: who gets the £150, and what if you haven't had a letter? (schemes; tool: switch) (2026-12-20: added when every queued topic was used; the fire safety topic is in open PR #89)
