@@ -63,16 +63,6 @@ export const OFFERS = [
     checked: "2026-12-17",
   },
   {
-    id: 4208684, mid: 16860, retailer: "Swan",
-    title: "20% off selected Swan Christmas gifts",
-    detail: "Swan's code for selected items in its Christmas gifting range, which includes some of its slow cookers and an air fryer. Full-price orders over £39.99 only.",
-    code: "GIFT",
-    url: "https://shop.swan-brand.co.uk/products/gifting",
-    starts: "2026-12-14T18:23:00Z", ends: "2026-12-20T23:59:00Z",
-    places: ["offers"],
-    checked: "2026-12-14",
-  },
-  {
     id: 4195712, mid: 16860, retailer: "Swan",
     title: "£50 off the Swan 20 litre dehumidifier",
     detail: "Sale price on Swan's website, £149.99 instead of £199.99 (2 December 2026), no code needed.",
