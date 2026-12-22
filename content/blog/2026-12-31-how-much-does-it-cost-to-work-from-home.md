@@ -8,7 +8,7 @@ draft: false
 products: monitor-plug, trv, room-thermometer
 ---
 
-Short answer: **the computer is cheap and the heating isn't. A laptop and a monitor running for eight hours cost about 17p at the rate I checked on 22 December 2026, rising to about 21p from 1 January. Running a 2kW electric heater for just two hours adds about £1.28 at the January rate.**
+Short answer: **the computer is cheap and the heating isn't. A laptop and a monitor running for eight hours cost about 17p at the Yorkshire rate I checked on 22 December 2026, rising to about 21p from 1 January. Running a 2kW electric heater for just two hours adds about £1.28 at the January rate.**
 
 So if you're back at the kitchen table after New Year, don't lose sleep over the laptop. Look at how you keep the room warm.
 
@@ -58,7 +58,7 @@ Fill the kettle to the top four times a day and it costs about as much as the la
 
 ## What the heating costs
 
-This is where the money goes. An empty house can be left cooler during the day. A house with you in it can't.
+This is where the money goes. An empty house can be left cooler during the day. With you in it, at least the room you're working in needs to stay warm.
 
 ### With an electric heater
 
@@ -71,7 +71,7 @@ Most heaters have a thermostat and will cycle on and off once the room is warm, 
 
 ### With gas central heating
 
-Say your work room needs about 1.5kW of heat, the figure our [gas or electric tool](/gas-or-electric/) uses for one room. Over eight hours that's 12 kWh of heat. The tool assumes a gas boiler is about 85% efficient, so you'd burn about 14.1 kWh of gas.
+Say your work room needs about 1.5kW of heat, the figure our [gas or electric tool](/gas-or-electric/) uses for one room. Over eight hours that's 12 kWh of heat. The tool assumes a gas boiler is about 85% efficient, so you'd burn about 14.1 kWh of gas. That's the high end: once the room is warm it may need less.
 
 | 12 kWh of heat from | Cost now | Cost from 1 January |
 |---|---|---|
@@ -95,7 +95,7 @@ Not for this tax year, if you're an employee. GOV.UK says that [from the tax yea
 1. **Earlier years.** The same page says you can still claim for the four previous tax years. You must have had to work from home, for example because your employer has no office. Choosing to work from home doesn't count, and you'll need to send evidence.
 2. **Your employer.** GOV.UK's guidance for employers says they can [pay up to £6 a week, or £26 a month, towards additional household expenses](https://www.gov.uk/expenses-and-benefits-homeworking/homeworking-expenses-and-benefits-that-are-exempt-from-tax) without reporting it or paying tax on it, as long as certain conditions are met. They don't have to pay it, but it costs nothing to ask.
 
-For scale, £6 would cover the laptop and monitor for a five-day week nearly six times over. It would also cover about four and a half of those two-hour heater sessions.
+For scale, £6 would cover the laptop and monitor for a five-day week nearly six times over. It would also cover more than four and a half of those two-hour heater sessions.
 
 ## How to keep the cost down
 
