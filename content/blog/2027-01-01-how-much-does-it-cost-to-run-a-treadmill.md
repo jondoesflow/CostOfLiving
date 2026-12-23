@@ -7,7 +7,7 @@ tool: when
 draft: false
 ---
 
-Short answer: **about 10p for a half-hour run, or 21p an hour. That's for a treadmill drawing 650W, at the Yorkshire rate that starts on 1 January 2027. A walk at 280W is nearer 9p an hour, and a hungrier machine at 928W is about 30p.**
+Short answer: **about 10p for a half-hour run, or 21p an hour. That's for a treadmill drawing 650W, at the Yorkshire rate that starts on 1 January 2027. A walk could be as little as 9p an hour (280W), and a hungrier machine at 928W is about 30p.**
 
 So if a treadmill is part of your New Year plan, the electricity shouldn't be what stops you. Here are the sums, and the one habit that's worth getting right.
 
@@ -36,7 +36,7 @@ The sum is:
 
 **watts ÷ 1,000 × hours × price per kWh = cost**
 
-| Session | Walking, 280W | Typical, 650W | High end, 928W |
+| Session | Low end (walking), 280W | Typical, 650W | High end, 928W |
 |---|---|---|---|
 | 10 minutes | 1.5p | 3.5p | 5.0p |
 | 30 minutes | 4.5p | 10.4p | 14.9p |
@@ -48,7 +48,7 @@ Two things push your figure around. Slate says heavier runners increase the powe
 
 The NHS says adults should do [at least 150 minutes of moderate activity a week, or 75 minutes of vigorous activity](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/). It counts brisk walking as moderate and running as vigorous.
 
-Here's what it would cost to do all of that on a treadmill, every week for 52 weeks:
+Here's what that would cost on a treadmill, every week for 52 weeks. The last two rows are double the NHS minimum for running, and the walking row uses the lowest figure in that test, so yours may be higher:
 
 | Weekly routine | Electricity a year | Cost a year |
 |---|---|---|
