@@ -108,3 +108,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] Warm Home Discount: who gets the £150, and what if you haven't had a letter? (schemes; tool: switch) (2026-12-20: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] How much does it cost to use a hairdryer? (habits; tool: when) (2026-12-21: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] How much does it cost to work from home? (habits; tool: gas) (2026-12-22: added when every queued topic was used; the fire safety topic is in open PR #89)
+- [x] How much does it cost to run a treadmill? (seasonal; tool: when) (2026-12-23: added when every queued topic was used; the fire safety topic is in open PR #89)
