@@ -80,7 +80,7 @@ including to the UK, so Jon decided on 13 Nov 2026 not to use it (see below).
 | --- | --- | --- | --- |
 | brkox | 129093 | 9 Nov 2026 | LED light kits for LEGO sets, sold to US collectors in US dollars. Jon decided on 11 November 2026: US-only, so don't use it. |
 | Meross Smarthome | 107077 | 11 Nov 2026 | Sells to UK buyers in US dollars ($30.99 for the UK MSS315MA 2-pack on 11 Nov 2026). Jon decided on 13 Nov 2026 to drop it and use Shelly for the smart plug pick. |
-| BLUETTI UK | 32273 | 18 Nov 2026 | Waiting for terms: "Cheap Watts/Awin terms/32273*.pdf" is not in OneDrive yet. Awin's API shows a UK programme in GBP with deep linking allowed and 5% commission, and the shop (bluettipower.co.uk) prices in GBP. Its two vouchers (APEXAFF6 and EL400AFF6, an extra 6% off two power station ranges, until 7 Dec 2026) wait until the terms are read. |
+| BLUETTI UK | 32273 | 18 Nov 2026 | Waiting for terms: "Cheap Watts/Awin terms/32273*.pdf" is not in OneDrive yet. Awin's API shows a UK programme in GBP with deep linking allowed and 5% commission, and the shop (bluettipower.co.uk) prices in GBP. Its vouchers (among them APEXAFF6 and EL400AFF6, an extra 6% off two power station ranges, until 7 Dec 2026; EL100MAFF6OFF, 6% off the Elite 100 mini, until 24 Feb 2027; and EL30MAFF5, 5% off the Elite 30 mini, until 29 Jan 2027) wait until the terms are read. |
 
 ## Rejections
 
@@ -99,6 +99,7 @@ including to the UK, so Jon decided on 13 Nov 2026 not to use it (see below).
 | tado UK | 24881 | By 13 Nov 2026 | Not found in email: shown as rejected in Awin's API on 13 Nov 2026 | Not wired in; nothing to change. Reapply later |
 | Heat Holders | 25357 | By 13 Nov 2026 | Not found in email: shown as rejected in Awin's API on 13 Nov 2026 | Not wired in; nothing to change. Reapply later |
 | SMEG | 74372 | 24 Nov 2026 | "Not looking to partner right now" | Not about the site; nothing to fix. Not wired in, so nothing on the site changes. Reapply later |
+| Pro Breeze | 19716 | 7 Dec 2026 | "Unfortunately, we're unable to approve your application at this time" | No reason about the site, so nothing to fix. Not wired in, so nothing on the site changes. Reapply later |
 
 ## Syncing with the Awin API (optional)
 
@@ -151,6 +152,76 @@ slow cookers the site already promotes (Swan's excludes sale items): Tower BLACK
 BLACKFRIDAY (23 Nov 00:01 to 30 Nov 23:59 UTC). They stay hidden until they
 start. Not added: Tower's Slush 'n' Whip £100 off (25 to 30 Nov), not
 energy-saving kit.
+
+30 November 2026: Tower BLACKFRIDAY ended on 29 Nov at 23:59 UTC and Awin no
+longer lists it, so it came out. The offer tests that used it as their example
+now use Simply LED BULBS10 (2020 to 2030). Swan BLACKFRIDAY and the Swan Nordic
+Duo offer end tonight (30 Nov, 23:59 UTC) and will come out on the next check.
+
+30 November 2026 (evening): Awin dropped the Swan Nordic Duo offer a few hours
+before its end, so it came out. Added two Christmas gifting codes, both GIFT, on
+`/offers/` only: Tower (20% off selected Christmas products, 1 Dec 00:01 to
+18 Dec 23:59 UTC) and Swan (20% off full-price items in its gifting range, £39.99
+minimum, excludes microwaves and spares, 1 Dec 00:01 to 6 Dec 23:59 UTC). Each
+gifting page lists a few slow cookers and an air fryer among kettles, toasters,
+cleaners and the like, so the codes fit the offers page. They don't go on the
+air fryer and slow cooker gift page, because neither range includes the models
+that page lists and a reader there could assume the code covers them. Swan
+BLACKFRIDAY ends at 23:59 tonight and comes out on the next check. The offer
+unit tests now check every offer's window instead of naming short-lived codes.
+
+1 December 2026: Swan BLACKFRIDAY ended on 30 Nov at 23:59 UTC and Awin no
+longer lists it, so it came out. No test named it, so none needed changing.
+
+2 December 2026: added Swan's sale price on its 20 litre dehumidifier (£149.99
+instead of £199.99, no code, 2 Dec 09:01 to 31 Jan 2027 09:00 UTC), checked on
+Swan's product page the same morning. It goes on `/offers/` and the dehumidifier
+running-cost page, as the site already covers dehumidifiers. Awin also listed a
+BLUETTI code, EL30MAFF5 (5% off the Elite 30 mini, until 29 Jan 2027); like
+BLUETTI's other codes it waits until the terms are read.
+
+7 December 2026: Swan GIFT ended on 6 Dec at 23:59 UTC and Awin no longer
+lists it, so it came out. No test named it, so none needed changing.
+
+7 December 2026 (afternoon): not added: Swan's handheld carpet cleaner at
+£29.99 with a free cleaning solution (7 Dec 10:47 to 31 Dec 23:59 UTC), as the
+site doesn't cover carpet cleaners and it isn't energy-saving kit.
+
+14 December 2026 (evening): added two more GIFT codes, both 20% off selected
+items in Christmas gifting ranges that include slow cookers and an air fryer:
+Swan GIFT (14 Dec 18:23 to 20 Dec 23:59 UTC, full-price orders over £39.99) and
+Tower GIFT (19 Dec 00:01 to 22 Dec 23:59 UTC), which follows on from the Tower
+GIFT offer ending on 18 Dec. On /offers/ only, like the earlier GIFT codes; the
+Tower one stays hidden until it starts.
+
+15 December 2026: added two upcoming Tower codes, both on almost everything for
+orders over £49.99 (excluding sale, clearance, microwaves and spares): BOXING,
+25% off (24 Dec 00:01 to 27 Dec 23:59 UTC), and NEWYEAR, 22% off (30 Dec 00:01
+to 10 Jan 23:59 UTC). On /offers/ only, and hidden until they start. Unlike
+BLACKFRIDAY they stay off the air fryer gift and running-cost pages: on 15 Dec
+three of the five Tower picks there were on sale (which the codes exclude) and
+the other two each cost under £49.99, so a reader there could assume a code
+covers a pick when it doesn't. Both landing pages load.
+
+17 December 2026: added Swan's matching codes, both on eligible full-price
+items when you spend £39.99 or more: BOXING, 25% off (24 Dec 00:01 to 27 Dec
+23:59 UTC; excludes "NPP", microwaves, refrigeration, spares and clearance, so
+the site says "some other lines" rather than guess what NPP means), and
+NEWYEAR, 21% off (30 Dec 00:01 to 10 Jan 23:59 UTC; excludes items on sale,
+microwaves, refrigeration, spares and clearance). On /offers/ only and hidden
+until they start: the codes exclude sale items and the Swan picks on the gift
+and cost pages weren't checked against them. Both landing pages load.
+
+19 December 2026: the first Tower GIFT code (4193327) ended on 18 Dec at 23:59
+UTC and Awin no longer lists it, so it came out. No test named it. The second
+Tower GIFT code (4208676, 19 to 22 Dec) started today; Tower's gifting page
+still lists some of its slow cookers and an air fryer, so its wording stands.
+
+21 December 2026: Swan GIFT (4208684) ended on 20 Dec at 23:59 UTC and Awin no
+longer lists it, so it came out. No test named it.
+
+23 December 2026: the second Tower GIFT code (4208676) ended on 22 Dec at 23:59
+UTC and Awin no longer lists it, so it came out. No test named it.
 
 ## Disclosure
 

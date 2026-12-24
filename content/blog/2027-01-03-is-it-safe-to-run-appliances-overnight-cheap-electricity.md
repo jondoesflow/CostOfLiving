@@ -1,7 +1,7 @@
 ---
 title: Is it safe to run appliances overnight on cheap electricity?
 description: Fire services say don't run washing machines, dryers or dishwashers while you sleep. Here's what that costs on a cheap night tariff, and the safer options.
-date: 2026-12-04
+date: 2027-01-03
 keywords: is it safe to run appliances overnight, washing machine overnight safe, cheap overnight electricity fire safety, tumble dryer overnight, charging e-bike overnight safe
 tool: when
 products: smoke-alarm
@@ -41,7 +41,7 @@ I haven't covered home electric car chargers here. That's a separate subject, so
 
 ## What the safe option costs
 
-Here's the honest bit. Running things while you're awake does cost more on a tariff like Go. These are the site's typical figures, with Yorkshire rates on 25 November 2026.
+Here's the honest bit. Running things while you're awake does cost more on a tariff like Go. These are worked examples using Yorkshire rates on 25 November 2026, which I checked were unchanged on 24 December 2026. They aren't a live quote: check your own tariff and region, particularly after the January price cap change. The source is the Octopus Energy API for [Go](https://api.octopus.energy/v1/products/GO-VAR-22-10-14/electricity-tariffs/E-1R-GO-VAR-22-10-14-M/standard-unit-rates/?period_from=2026-11-25T00:00:00Z&period_to=2026-11-26T00:00:00Z), [Flexible](https://api.octopus.energy/v1/products/VAR-22-11-01/electricity-tariffs/E-1R-VAR-22-11-01-M/standard-unit-rates/?period_from=2026-11-25T00:00:00Z&period_to=2026-11-26T00:00:00Z) and [Cosy](https://api.octopus.energy/v1/products/COSY-22-12-08/electricity-tariffs/E-1R-COSY-22-12-08-M/standard-unit-rates/?period_from=2026-11-25T00:00:00Z&period_to=2026-11-26T00:00:00Z).
 
 | Appliance (typical use) | Go, cheap hours (9.40p) | Go, daytime (33.06p) | Flexible Octopus, Direct Debit (25.60p) | Cosy Octopus, 1pm to 4pm (13.59p) |
 |---|---|---|---|---|
@@ -63,26 +63,21 @@ Not every cheap window is in the middle of the night. On Cosy Octopus in Yorkshi
 
 ### 2. Cut what goes in the machine
 
-Devon and Somerset Fire and Rescue's own money-saving tips are about doing less, not doing it at night: "Make sure your washing machine is full before you do a load," and "could you air dry rather than using the tumble dryer?" One fewer dryer load a week saves more than moving it to a cheaper hour.
+Devon and Somerset Fire and Rescue's own money-saving tips are about doing less, not doing it at night: "Make sure your washing machine is full before you do a load," and "could you air dry rather than using the tumble dryer?" One fewer full dryer load a week avoids the cost of running that load altogether.
 
 ### 3. Run the big one first
 
-The tumble dryer is where most of the money is. If you can only fit one appliance into a cheap daytime window, make it that one.
+The tumble dryer is where most of the money is. If you can only fit one appliance into a cheap daytime window while you're at home and awake, make it that one.
 
 ### 4. Keep the machines themselves safe
 
 The same fire service says: "Make sure you keep the lint filters on tumble dryers super clean." It's also worth checking whether your appliance has been recalled. [Electrical Safety First](https://www.electricalsafetyfirst.org.uk/product-recalls/) and [Register My Appliance](https://www.registermyappliance.org.uk/) both list recalls, and registering your appliance is a way to hear about safety repairs or recalls.
 
-## If you do run something overnight anyway
+## Make a bedtime fire safety check
 
-I'd rather you didn't. But if you're going to, Devon and Somerset Fire and Rescue gives two steps for when night use can't be avoided:
+Working alarms and closed internal doors are important precautions, not a reason to run appliances while asleep. Follow the [Home Office bedtime checklist](https://www.gov.uk/government/publications/make-your-home-safe-from-fire/fire-safety-in-the-home-accessible-version#make-a-bedtime-check): switch off or unplug appliances that aren't designed to stay on, close internal doors and keep your exit routes clear.
 
-- Make sure all your smoke alarms are working, and if possible consider one near the appliance.
-- "Close all doors that lead to the room with the appliance you're using in."
-
-It also points out that kitchens shouldn't have smoke alarms; use a heat alarm there instead.
-
-The government guide says to "fit at least one smoke alarm on every level of your home" and "test your smoke alarms at least monthly". It also says you're "around 8 times more likely to die in a fire if you do not have a working smoke alarm in your home." If you charge an e-bike or e-scooter at home, London Fire Brigade says to "fit a smoke alarm in the area where you charge your batteries", charge on a hard, flat surface and unplug the charger once it's finished.
+Fit at least one smoke alarm on every floor and test them monthly. In the kitchen, use a heat alarm rather than a smoke alarm. Ask your local fire and rescue service if you're unsure about alarm placement. If you charge an e-bike or e-scooter at home, use the maker's recommended charger, charge on a hard, flat surface away from escape routes while you're awake and present, and unplug it when charged. [London Fire Brigade's charging guidance](https://www.london-fire.gov.uk/safety/e-bikes-and-e-scooters/how-to-charge-e-bikes-and-e-scooters-safely/) explains why.
 
 ## Next step
 
