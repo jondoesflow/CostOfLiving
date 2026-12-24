@@ -92,7 +92,7 @@ A payment that asks millions of people for their bank details is a gift to scamm
 
 ## What £100 covers
 
-It lands just as prices go up. [Ofgem's price cap](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges) rose 26% on 1 January to £2,166 a year for a typical household paying by Direct Debit. If you're on a fixed tariff, your rates don't change until the fix ends. That's £443 more than the £1,723 it was before, if prices stayed at this level for a whole year.
+It lands just as prices go up. [Ofgem's price cap](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges) rose 26% on 1 January to £2,166 a year for a typical household paying by Direct Debit. That's £443 more than the £1,723 it was before, if prices stayed at this level for a whole year. If you're on a fixed tariff, your rates don't change until the fix ends.
 
 At the new average rates, £100 pays for either:
 
