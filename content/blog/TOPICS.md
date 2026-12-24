@@ -79,7 +79,7 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] Heat pump dryer: is it worth replacing your tumble dryer? (big upgrades; tool: when) (2026-11-23)
 - [x] The greenest time to use electricity, and why it's often the cheapest (tariffs; tool: when) (2026-11-24)
 - [x] The January 2027 price cap: what it means for your bill (topical; tool: switch) (2026-11-25, price cap announcement day)
-- [ ] Fire safety and cheap overnight electricity: what's safe to leave running (habits; tool: when)
+- [x] Fire safety and cheap overnight electricity: what's safe to leave running (habits; tool: when) (2026-12-24: PR #89 reconciled; publication 2027-01-03)
 - [x] How much does it cost to run a slow cooker? (habits; tool: plan) (2026-11-26)
 - [x] How much does it cost to charge a mobility scooter or e-bike? (habits; tool: when) (2026-11-27)
 - [x] Is it worth switching energy tariff this winter? How to check with your own data (tariffs; tool: switch) (2026-11-28)
