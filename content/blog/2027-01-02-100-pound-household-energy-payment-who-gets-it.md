@@ -7,11 +7,11 @@ tool: switch
 draft: false
 ---
 
-Short answer: **you should get £100 if you live in England and your main home is in council tax band A to D on 4 January 2027. Pay your council tax by Direct Debit? You don't need to do anything, and the money should go into your bank account. If you don't, give your council your bank details by 1 March 2027, or you'll normally get the £100 as a credit on your council tax account instead.**
+Short answer: **you should get £100 if you live in England and your main home is in council tax band A to D on 4 January 2027. Pay your council tax by Direct Debit from your own account? You don't need to do anything, and the money should go into your bank account. If you don't, give your council your bank details by 1 March 2027, or you'll normally get the £100 as a credit on your council tax account instead.**
 
 It comes from your council, not your energy supplier. So don't look for it on your energy bill.
 
-Everything below comes from GOV.UK, mainly the [factsheet for households](https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households) and the [guidance for councils](https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities/household-energy-payment-2027-guidance-for-billing-authorities). I checked both on 24 December 2026.
+The scheme details below come from GOV.UK, mainly the [factsheet for households](https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households) and the [guidance for councils](https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities/household-energy-payment-2027-guidance-for-billing-authorities). I checked both on 24 December 2026.
 
 ## Who gets it
 
@@ -32,21 +32,25 @@ Not sure of your band? Look up your address with the [GOV.UK council tax band ch
 |---|---|
 | Your council tax is fully covered by council tax support | Yes, if the home qualifies |
 | Everyone in the home is a student, and it's exempt from council tax | Yes, if the home qualifies (shared houses can differ, see below) |
+| Home is exempt because everyone in it is under 18 or has a severe mental impairment, or it's an annexe where a dependent relative lives | Yes, if the home qualifies |
+| Military accommodation that's exempt from council tax | Not from the council. The Ministry of Defence is being funded to give equivalent support |
 | Band E home, billed as band D under the disabled band reduction scheme | Yes |
 | New-build that gets its band between 5 January and 31 May 2027 | Yes, if it would otherwise have qualified on 4 January |
 | Shared house (HMO) where the landlord is responsible for the council tax | No, but ask about the council's discretionary fund |
 | Bands E to H | Not the main payment, but there's a discretionary fund |
-| You win a band challenge after 4 January | No change. Your band on 4 January is the one that counts |
+| You win a band challenge after 4 January | No change to the main payment: your band on 4 January is the one that counts. If the new band would have qualified, ask about the discretionary fund |
 
 If you're in Wales, Scotland or Northern Ireland, this scheme doesn't cover you. The UK government says the devolved governments will get matching funding and is calling on them to offer equivalent support, so check what your own government has announced.
 
 ## How and when it's paid
 
-**If you pay council tax by Direct Debit,** your council should pay the £100 straight into that account. Councils have been asked to do it within the first week from 4 January where they can. They may hold off to run checks, for example if your Direct Debit details changed recently or someone else pays it for you.
+**If you pay council tax by Direct Debit,** your council should pay the £100 straight into that account. Councils have been asked to do it within the first week from 4 January where they can. They may hold off to run checks, for example if your Direct Debit details changed recently.
+
+**If someone else pays your Direct Debit,** or the account isn't in the name of the person responsible for the council tax, it shouldn't be paid automatically. Your council should ask for your bank details instead, so give them by 1 March.
 
 **If you don't pay by Direct Debit,** you need to give your council your bank details. The government says about [seven million eligible households](https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter) are in this group. A letter explaining how should have been sent in December.
 
-**If you do nothing,** you don't normally lose the money. After 1 March 2027 your council can put it on your council tax account as a credit. That comes off your council tax, or you can ask for it back as a refund.
+**If you do nothing,** you don't normally lose the money. After 1 March 2027 your council can put it on your council tax account as a credit. That comes off your council tax, or you can ask for it back as a refund. If you have no council tax to pay, give your bank details if you can, or ask your council how to claim the credit back.
 
 Either way, look for the words **GOV ENERGY PAYMENT** on your bank statement or council tax bill.
 
@@ -70,7 +74,7 @@ Each council sets its own rules, and an award can be up to £100. The guidance s
 - tenants in shared houses where the landlord is responsible for the council tax
 - low-income homes on heating oil or a heat network
 
-Some councils will pay people automatically, some will ask you to apply, and some will do both. Look on your council's website now, then again in mid-February. You can find the right site with [GOV.UK's council finder](https://www.gov.uk/find-local-council).
+Councils can pay people automatically, ask you to apply, or do both. Look on your council's website now, then again in mid-February. You can find the right site with [GOV.UK's council finder](https://www.gov.uk/find-local-council).
 
 ## Will it affect your benefits or tax?
 
@@ -88,7 +92,7 @@ A payment that asks millions of people for their bank details is a gift to scamm
 
 ## What £100 covers
 
-It lands just as prices go up. [Ofgem's price cap](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges) rose 26% on 1 January to £2,166 a year for a typical household paying by Direct Debit. That's £443 more than the £1,723 it was before, if prices stayed at this level for a whole year.
+It lands just as prices go up. [Ofgem's price cap](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges) rose 26% on 1 January to £2,166 a year for a typical household paying by Direct Debit. If you're on a fixed tariff, your rates don't change until the fix ends. That's £443 more than the £1,723 it was before, if prices stayed at this level for a whole year.
 
 At the new average rates, £100 pays for either:
 
@@ -97,10 +101,10 @@ At the new average rates, £100 pays for either:
 
 Using the typical figures behind the Cheap Watts tools, 306 kWh is about 76 full tumble dryer loads. That's useful, but it covers less than a quarter of a £443 rise. I went through the new rates in [what the January price cap means for your bill](/blog/january-2027-price-cap-what-it-means-for-your-bill/).
 
-This is also separate from the £150 Warm Home Discount, which comes off your electricity bill through your supplier. If you qualify for both, you can get both.
+This is also separate from the [£150 Warm Home Discount](/blog/warm-home-discount-who-gets-it-no-letter/), which comes off your electricity bill through your supplier. If you qualify for both, you can get both.
 
 ## Next step
 
-Check how you pay your council tax. If it's by Direct Debit, look for GOV ENERGY PAYMENT on your bank statement during January. If it isn't, go to your council's website and give them your bank details before 1 March.
+Check how you pay your council tax. If it's by Direct Debit from your own account, look for GOV ENERGY PAYMENT on your bank statement during January. If it isn't, go to your council's website and give them your bank details by 1 March.
 
 Then make the £100 go further. If you have a smart meter, [Should I switch?](/should-i-switch/) uses your own usage to show whether another tariff would cost you less.
