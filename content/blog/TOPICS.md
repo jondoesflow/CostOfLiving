@@ -109,3 +109,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] How much does it cost to use a hairdryer? (habits; tool: when) (2026-12-21: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] How much does it cost to work from home? (habits; tool: gas) (2026-12-22: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] How much does it cost to run a treadmill? (seasonal; tool: when) (2026-12-23: added when every queued topic was used; the fire safety topic is in open PR #89)
+- [x] £100 Household Energy Payment: who gets it, and do you need to do anything? (support; tool: switch) (2026-12-24: added when every queued topic was used; the fire safety topic is in open PR #89)
