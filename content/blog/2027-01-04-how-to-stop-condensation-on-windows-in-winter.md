@@ -8,7 +8,7 @@ products: dehumidifier, room-thermometer
 draft: false
 ---
 
-Short answer: **wipe the wet windows each morning, let the damp air out for a few minutes, and run the extractor fan when you cook or wash. Most of that is free or costs pennies. A dehumidifier helps if it's still bad, at about 64p for eight hours.**
+Short answer: **wipe the wet windows each morning, let the damp air out for a few minutes, and run the extractor fan when you cook or wash. Most of that is free or costs pennies. A dehumidifier helps if it's still bad, at about 64p for eight hours at January 2027 prices.**
 
 You might worry that opening a window throws your heating money away. It does cost something, but probably less than you'd think. The sums are below.
 
@@ -38,12 +38,12 @@ The costs use Flexible Octopus Direct Debit rates for Yorkshire from 1 January 2
 | Fix | Energy used | Cost |
 |---|---|---|
 | Wiping the windows, lids on pans, doors shut | None | Free |
-| Extractor fan for an hour, 5W to 36W | 0.005 to 0.036 kWh | 0.2p to 1.2p |
+| Extractor fan for an hour, 5W to 36W (electricity only) | 0.005 to 0.036 kWh | 0.2p to 1.2p |
 | Airing one bedroom, gas heating | About 0.17 kWh of gas | About 2p |
 | Dehumidifier, 250W for eight hours | 2 kWh | 64p |
-| Condenser or vented tumble dryer, full load | 4 kWh | £1.28 |
+| Condenser tumble dryer, or one vented outside, full load | 4 kWh | £1.28 |
 
-The fan range is from [Which?](https://www.which.co.uk/reviews/bathrooms/article/how-to-buy-the-best-bathroom-extractor-fan-a9HuT4z2cKzY), which says bathroom fans typically use 5 to 36 watts. Even the hungriest of those, run for an hour every day, costs about £4.22 a year. Please don't switch the fan off to save money.
+The fan range is from [Which?](https://www.which.co.uk/reviews/bathrooms/article/how-to-buy-the-best-bathroom-extractor-fan-a9HuT4z2cKzY), which says bathroom fans typically use 5 to 36 watts. Even the hungriest of those, run for an hour every day, costs about £4.22 a year in electricity. It pushes some warm air out too, like an open window does, but that's how it gets rid of the damp. Please don't switch the fan off to save money.
 
 The dehumidifier and dryer are the typical figures from the Cheap Watts tools.
 
@@ -73,7 +73,7 @@ Two things to avoid. CSE says not to use portable gas heaters indoors, because t
 
 ## Should you sleep with the window open?
 
-The advice differs here. [Which?](https://www.which.co.uk/reviews/damp/article/how-to-stop-condensation-acozb9j5hEsb) suggests having bedroom windows slightly open to clear condensation. The NHS says it's best to keep bedroom windows closed at night in cold weather.
+[Which?](https://www.which.co.uk/reviews/damp/article/how-to-stop-condensation-acozb9j5hEsb) suggests having bedroom windows slightly open to clear condensation, but it doesn't say whether that means all night. The NHS says it's best to keep bedroom windows closed at night in cold weather.
 
 I'd go with the NHS, particularly if anyone in the house is older or has a health condition. Keep the trickle vents open overnight, then air the room in the morning.
 
@@ -87,7 +87,11 @@ So avoid letting rooms go stone cold, but don't assume you have to heat an empty
 
 CSE lists a dehumidifier as something for severe cases, so try the free fixes first. Which? says they can be particularly useful if you often dry clothes inside.
 
-At 64p for eight hours, four sessions a week for 13 weeks of winter comes to about £33. Running it only when the washing's drying keeps that down. If your electricity price changes through the day, the [Cheap Watts price checker](/) will find the cheapest hours to run it.
+At 64p for eight hours, four sessions a week for 13 weeks of winter comes to about £33. Bigger machines use more, so check the label. Running it only when the washing's drying keeps the cost down.
+
+Shut the window while it's on. CSE says a dehumidifier works more efficiently with the doors and windows in that room closed. So it's one or the other: a window open, or the dehumidifier running.
+
+If your electricity price changes through the day, the [Cheap Watts price checker](/) will find the cheapest hours. Pick ones when you're [awake and at home](/blog/is-it-safe-to-run-appliances-overnight-cheap-electricity/).
 
 To see whether you need one, buy a humidity meter (a hygrometer). CSE says they start at about £8, recommends keeping humidity between 40% and 60%, and says there's a risk of mould above 60%.
 
@@ -97,7 +101,7 @@ Sometimes no amount of wiping will fix it.
 
 - **Water between the panes** of double glazing can mean the window seals are old or damaged. Which? says to check whether the windows are still under warranty.
 - **Damp patches away from the windows** could be a leak, a broken gutter or water getting in from outside.
-- **If you rent**, tell your landlord, and do it in writing. [Citizens Advice](https://www.citizensadvice.org.uk/housing/repairs-in-rented-housing/repairs-common-problems/repairs-damp/) says your landlord shouldn't blame you for damp, and that it's their responsibility to find the cause.
+- **If you rent**, tell your landlord, and do it in writing. [Citizens Advice](https://www.citizensadvice.org.uk/housing/repairs-in-rented-housing/repairs-common-problems/repairs-damp/) (this page covers England) says your landlord shouldn't blame you for damp, and that it's their responsibility to find the cause.
 
 Don't sit on it if there's mould. [Government guidance](https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2) says damp and mould mainly affect the airways and lungs, and can cause serious illness.
 
