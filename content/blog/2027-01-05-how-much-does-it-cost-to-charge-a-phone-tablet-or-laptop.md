@@ -52,7 +52,7 @@ This assumes flat to full every single day, which is more than many people need.
 
 Take a busy house with four phones, two tablets and two small laptops, all charged from empty every day. That comes to about 110 kWh a year, or £35 at the January rate. That's less than 10p a day for the lot.
 
-My phone figure is probably on the high side. [Which?](https://www.which.co.uk/news/article/how-much-does-it-really-cost-you-to-leave-your-tech-on-standby-a9Elw3D3HKUR) tested four phones with a power meter and put the cost of charging overnight, every night, at £1.43 a year. That article was last updated in 2023, so the electricity price behind it is older than mine.
+My phone figure is probably on the high side. [Which?](https://www.which.co.uk/news/article/how-much-does-it-really-cost-you-to-leave-your-tech-on-standby-a9Elw3D3HKUR) tested four phones with a power meter and put the cost of charging overnight, every night, at £1.43 a year. That article is dated July 2024, so the electricity price behind it is older than mine.
 
 One gap to know about: these sums cover filling the battery. If you use a laptop while it's plugged in, you pay for the power it's using as well.
 
@@ -72,6 +72,8 @@ Yes, but hardly any. [Ecodesign rules kept in UK law](https://www.legislation.go
 
 - **Chargers up to 49W** (most phone and tablet ones): 0.10W
 - **Chargers above 49W** (many laptop ones): 0.21W
+
+Chargers that supply more than one voltage at once are allowed 0.30W.
 
 Leave a charger at the 0.10W limit plugged in all year and it uses 0.88 kWh. That's about 28p at the January rate. A bigger one at 0.21W costs about 59p.
 
