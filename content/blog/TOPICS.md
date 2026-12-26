@@ -111,3 +111,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] How much does it cost to run a treadmill? (seasonal; tool: when) (2026-12-23: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] £100 Household Energy Payment: who gets it, and do you need to do anything? (support; tool: switch) (2026-12-24: added when every queued topic was used; the fire safety topic is in open PR #89)
 - [x] How do you stop condensation on windows in winter without a big bill? (habits; tool: when) (2026-12-25: added when every queued topic was used)
+- [x] How much does it cost to charge a phone, tablet or laptop? (habits; tool: when) (2026-12-26: added when every queued topic was used)
