@@ -47,7 +47,7 @@ This is where the habit matters more than the rail. These figures all use the Ja
 
 The last column is the worst case. It assumes the rail draws full power the whole time. If yours has a thermostat, it will switch the element on and off once it's up to temperature, so the real figure should be lower. How much lower depends on the rail, the setting and how cold your bathroom is.
 
-A basic rail with a plain on/off switch may have nothing to rein it in, so check the manual before you assume yours cuts out.
+A basic rail with a plain on/off switch may hold a fixed temperature, but it won't switch itself off when you've finished. Check the manual to see what yours does.
 
 ## Should you leave a heated towel rail on all the time?
 
@@ -83,7 +83,7 @@ A towel rail is fine for a damp towel. For a load of washing, I'd use an airer.
 
 The typical figure in the Cheap Watts tools for a heated airer is about 300W for four hours. That's 1.2 kWh, or 38.5p at the January rate. A 300W towel rail costs exactly the same to run for four hours, but an airer is made to spread a load out, so you get more dried for your money. I compared airers with dryers in [heated airer vs tumble dryer](/blog/heated-airer-vs-tumble-dryer-running-cost/).
 
-Whichever you use, the water has to go somewhere. [Hartlepool Council](https://www.hartlepool.gov.uk/private-sector-housing/Damp-Condensation-Mould-Advice) suggests drying clothes on a rack in a room with the window slightly open and the door closed. In the bathroom, it says to use the extractor fan and open the window for around 20 minutes after bathing.
+Whichever you use, the water has to go somewhere. [Hartlepool Council](https://www.hartlepool.gov.uk/private-sector-housing/Damp-Condensation-Mould-Advice) suggests drying clothes on a rack in a room with the window slightly open and the door closed. In the bathroom, it says to use the extractor fan, and to open the window while you bathe and for around 20 minutes after.
 
 ## Does the time of day matter?
 
