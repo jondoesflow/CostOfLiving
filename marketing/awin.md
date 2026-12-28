@@ -223,6 +223,10 @@ longer lists it, so it came out. No test named it.
 23 December 2026: the second Tower GIFT code (4208676) ended on 22 Dec at 23:59
 UTC and Awin no longer lists it, so it came out. No test named it.
 
+28 December 2026: Tower BOXING (4209511) and Swan BOXING (4212626) ended on
+27 Dec at 23:59 UTC and Awin no longer lists either, so both came out. No test
+named them.
+
 ## Disclosure
 
 Every pick is labelled as an affiliate link wherever it appears, and the
