@@ -70,8 +70,8 @@ Check these before you buy. On some taps, the filters cost more than the electri
 
 [Which?](https://www.which.co.uk/reviews/hot-water-taps/article/quookers-and-boiling-water-taps-are-they-worth-it-a6qXz2A1zq4E) lists these brand by brand:
 
-- **Qettle:** £34 a filter, replaced twice a year. That's £68 a year.
-- **Franke:** £90 a cartridge, around every six months. That's about £180 a year.
+- **Qettle:** about £34 a filter, every three to six months. That's roughly £68 to £136 a year.
+- **Franke:** £90 a cartridge, every six to 12 months. That's £90 to £180 a year.
 - **Quooker:** scale control filters are £90 each, and Which? says you might want them in a hard water area. How often you replace them depends on how much you use the tap.
 
 Compare that with the best result the tap managed in my table: about £14 a year less than a kettle filled to twice what you need. One filter wipes it out.
@@ -80,7 +80,7 @@ If you're looking at a particular model, ask what the filters cost and how often
 
 ## Will the tap ever pay for itself?
 
-I can't make it. Which? puts the cheapest tap in its comparison at £234, checked in November 2025, with some models over £3,000. At £14 a year, that £234 would take more than 16 years to come back, with nothing spent on filters or fitting.
+I can't make it. The cheapest tap in the Which? comparison table is £234, checked in November 2025, though the same page says that brand's prices start at £480. Some models are over £3,000. Even at £234, and saving £14 a year, it would take more than 16 years to get your money back, with nothing spent on filters or fitting.
 
 Which? gets there by a different route. Its table has the cheapest Quooker costing £13.71 a year to run, against £43.79 for a cheap kettle, before filters and maintenance. That's kinder to the tap than my sums are. Its £13.71 is below what 10W of standby alone comes to at my rate, and the page doesn't show how it was worked out.
 
@@ -101,7 +101,7 @@ If you've got children at home, look for a tap with a safety button or childproo
 You've paid for it, so get the best out of it:
 
 1. **Use it for pans as well as mugs.** Water for pasta or veg can come from the tap, so you aren't heating it from cold on an electric hob. Take care carrying a pan of boiling water.
-2. **Switch it off for long trips.** [Quooker's tips for use](https://www.hbh-woolacotts.co.uk/rpfiles/Maintenance.pdf) say it's economical to switch the tank off if you're away for two weeks or more. At 10W, a fortnight is worth about £1.08, so don't turn the car round for it.
+2. **Switch it off for long trips.** [Quooker's tips for use](https://www.hbh-woolacotts.co.uk/rpfiles/Maintenance.pdf) say it's economical to switch the tank off if you're away for two weeks or more. At 10W, a fortnight is worth about £1, so don't turn the car round for it.
 3. **Keep up with the limescale advice.** Check your manual for how often to change the filter or descale the tank, especially in a hard water area.
 
 ## If you're sticking with the kettle
