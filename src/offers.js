@@ -13,16 +13,6 @@ import { awinUrl } from "./products.js";
 
 export const OFFERS = [
   {
-    id: 4209511, mid: 20823, retailer: "Tower",
-    title: "25% off most of Tower's range on orders over £49.99",
-    detail: "Tower's Boxing Day code for orders over £49.99. Excludes items already on sale, clearance, microwaves and spares.",
-    code: "BOXING",
-    url: "https://www.towerhousewares.co.uk/pages/boxing-day-sale",
-    starts: "2026-12-24T00:01:00Z", ends: "2026-12-27T23:59:00Z",
-    places: ["offers"],
-    checked: "2026-12-15",
-  },
-  {
     id: 4209515, mid: 20823, retailer: "Tower",
     title: "22% off most of Tower's range on orders over £49.99",
     detail: "Tower's New Year code for orders over £49.99. Excludes items already on sale, clearance, microwaves and spares.",
@@ -31,16 +21,6 @@ export const OFFERS = [
     starts: "2026-12-30T00:01:00Z", ends: "2027-01-10T23:59:00Z",
     places: ["offers"],
     checked: "2026-12-15",
-  },
-  {
-    id: 4212626, mid: 16860, retailer: "Swan",
-    title: "25% off full-price Swan items when you spend £39.99 or more",
-    detail: "Swan's Boxing Day code for eligible full-price items. Excludes microwaves, refrigeration, spares, clearance and some other lines (see Swan's terms).",
-    code: "BOXING",
-    url: "https://shop.swan-brand.co.uk/pages/boxing-day-sale",
-    starts: "2026-12-24T00:01:00Z", ends: "2026-12-27T23:59:00Z",
-    places: ["offers"],
-    checked: "2026-12-17",
   },
   {
     id: 4212627, mid: 16860, retailer: "Swan",
