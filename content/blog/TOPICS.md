@@ -113,3 +113,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] How do you stop condensation on windows in winter without a big bill? (habits; tool: when) (2026-12-25: added when every queued topic was used)
 - [x] How much does it cost to charge a phone, tablet or laptop? (habits; tool: when) (2026-12-26: added when every queued topic was used)
 - [x] How much does it cost to run a heated towel rail? (habits; tool: when) (2026-12-27: added when every queued topic was used)
+- [x] Is a boiling water tap cheaper to run than a kettle? (habits; tool: gas) (2026-12-28: added when every queued topic was used)
