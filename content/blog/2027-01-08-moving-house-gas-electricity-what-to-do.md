@@ -28,7 +28,7 @@ Take a photo of each meter at both homes. If there's an argument about a bill la
 
 ## Before you leave the old place
 
-**On a fixed tariff?** You might be charged an exit fee for ending the contract early. Your supplier might let you keep the same tariff at the new address without a fee, so ask before you assume either way. If you do end the contract, you'll go onto a standard variable tariff in the new home.
+**On a fixed tariff?** You might be charged an exit fee for ending the contract early, though not normally [in its last 49 days](/blog/switching-energy-supplier-rules-exit-fees-how-long/). Your supplier might let you keep the same tariff at the new address without a fee, so ask before you assume either way. If you do end the contract, you'll go onto a standard variable tariff in the new home.
 
 **Got a smart meter?** Check it's sending readings automatically. If it isn't, take a final reading yourself and send it in. Leave the in-home display behind for the next people, because it stays with the home.
 
@@ -39,7 +39,7 @@ Take a photo of each meter at both homes. If there's an argument about a bill la
 Ask the seller, landlord or letting agent first. If nobody knows, Citizens Advice explains [how to find out](https://www.citizensadvice.org.uk/consumer/energy/energy-supply/moving-home-your-energy-supply/find-out-who-your-gas-or-electricity-supplier-is/):
 
 - **Gas:** search the postcode on [Find My Supplier](https://www.findmysupplier.energy/).
-- **Electricity:** find the network operator for the postcode, then search for the supplier on that operator's website.
+- **Electricity:** find the network operator for the postcode on the Energy Networks Association website, then search for the supplier on that operator's website.
 
 They can be two different companies, so check both.
 
@@ -55,9 +55,9 @@ That's often not the cheapest price on offer. Here's a real example from Octopus
 | --- | --- | --- | --- |
 | Flexible, not paying by Direct Debit | 34.92p | 11.74p | None |
 | Flexible, paying by Direct Debit | 33.08p | 11.14p | None |
-| 12M Fixed | 29.74p | 9.69p | £50 per fuel |
+| 12M Fixed, paying by Direct Debit | 29.74p | 9.69p | £50 per fuel |
 
-Take [Ofgem's typical home](https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf), using 2,500 kWh of electricity and 9,500 kWh of gas a year. At those prices the fix works out about £221 a year cheaper than Flexible by Direct Debit. The daily standing charges are almost identical, so nearly all of that is the unit rates.
+Take [Ofgem's typical home](https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf), using 2,500 kWh of electricity and 9,500 kWh of gas a year. At those prices the fix works out about £221 a year cheaper than Flexible by Direct Debit. The daily standing charges are almost identical, so the saving comes from the unit rates.
 
 Two warnings about that number. It assumes Flexible stays at January's price all year, and it won't: it can change every three months with the [price cap](/blog/ofgem-price-cap-explained-how-it-affects-your-bill/). If prices fall, the gap shrinks or disappears. Your region and supplier will be different too.
 
@@ -91,7 +91,7 @@ You can also ask to move to paying by credit instead. You'll probably need to pa
 
 This one is less well known. If the last occupier has told the supplier they've left and nobody new has been in touch, the supplier may be able to switch a smart meter to pay as you go remotely.
 
-Ofgem says suppliers can already do this under the existing rules, though it says few have taken it up so far. It has [consulted on guidance](https://www.ofgem.gov.uk/consultation/proposed-moving-home-process-guidance) for how it should work, including a suggested two-week grace period so new people aren't cut off. The consultation closed on 9 December 2026, and I couldn't find a final decision when I checked on 29 December.
+Ofgem says suppliers can already do this under the existing rules. It says some already run something similar, though take-up is limited so far. It has [consulted on guidance](https://www.ofgem.gov.uk/consultation/proposed-moving-home-process-guidance) for how it should work, including a suggested two-week grace period so new people aren't cut off. Responses were due by 9 December 2026, and I couldn't find a final decision when I checked on 29 December.
 
 In the draft, any credit used in that grace period has to be paid back. The two weeks would also start when the last person moves out, so on a home that's been empty for a while they could be over before you arrive.
 
@@ -99,7 +99,7 @@ The way to avoid all that is to get in touch early, before you move in if you ca
 
 ## If anyone at home needs extra support
 
-Don't assume your place on the Priority Services Register follows you to the new address. Once you know who your supplier will be, ask to join theirs if someone is over state pension age, disabled or has a long-term illness. I've covered [who can join and what you get](/blog/priority-services-register-who-can-join/) in a separate post.
+Don't assume your place on the Priority Services Register follows you to the new address. Once you know who your supplier will be, ask to join theirs if, for example, someone is over state pension age, pregnant, disabled or has a long-term illness, or you have young children. I've covered [who can join and what you get](/blog/priority-services-register-who-can-join/) in a separate post.
 
 ## What to do next
 
