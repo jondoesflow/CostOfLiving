@@ -48,9 +48,9 @@ export const OFFERS = [
     detail: "Applies to full-price orders over £39.99 on Swan's website.",
     code: "SWAN12",
     url: "https://shop.swan-brand.co.uk/",
-    starts: "2024-01-29T14:40:00Z", ends: "2026-12-31T14:31:00Z",
+    starts: "2024-01-29T14:40:00Z", ends: "2027-12-31T14:31:00Z",
     places: ["offers", "gifts:air-fryers-slow-cookers"],
-    checked: "2026-11-09",
+    checked: "2026-12-30",
   },
   {
     id: 919337, mid: 5190, retailer: "Simply LED",
