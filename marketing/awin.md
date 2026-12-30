@@ -100,6 +100,7 @@ including to the UK, so Jon decided on 13 Nov 2026 not to use it (see below).
 | Heat Holders | 25357 | By 13 Nov 2026 | Not found in email: shown as rejected in Awin's API on 13 Nov 2026 | Not wired in; nothing to change. Reapply later |
 | SMEG | 74372 | 24 Nov 2026 | "Not looking to partner right now" | Not about the site; nothing to fix. Not wired in, so nothing on the site changes. Reapply later |
 | Pro Breeze | 19716 | 7 Dec 2026 | "Unfortunately, we're unable to approve your application at this time" | No reason about the site, so nothing to fix. Not wired in, so nothing on the site changes. Reapply later |
+| Heatable | 18758 | By 30 Dec 2026 | Not found in email: shown as rejected in Awin's API on 30 Dec 2026, and no email mentions Heatable | Not wired in; nothing to change. Reapply later |
 
 ## Syncing with the Awin API (optional)
 
