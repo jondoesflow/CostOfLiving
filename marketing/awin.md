@@ -227,6 +227,10 @@ UTC and Awin no longer lists it, so it came out. No test named it.
 27 Dec at 23:59 UTC and Awin no longer lists either, so both came out. No test
 named them.
 
+30 December 2026: Awin now gives Swan SWAN12 (2563170) an end of 31 Dec 2027
+at 14:31 UTC, a year later than the date the site had, so its end date moved.
+Everything else Awin lists for it is unchanged.
+
 ## Disclosure
 
 Every pick is labelled as an affiliate link wherever it appears, and the
