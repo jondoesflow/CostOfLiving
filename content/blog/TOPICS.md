@@ -115,3 +115,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] How much does it cost to run a heated towel rail? (habits; tool: when) (2026-12-27: added when every queued topic was used)
 - [x] Is a boiling water tap cheaper to run than a kettle? (habits; tool: gas) (2026-12-28: added when every queued topic was used)
 - [x] Moving house: what do you need to do about your gas and electricity? (billing; tool: switch) (2026-12-29: added when every queued topic was used)
+- [x] Does defrosting your freezer save money? (habits; tool: switch) (2026-12-30: added when every queued topic was used)
