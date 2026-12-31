@@ -53,29 +53,29 @@ This is the bit worth remembering. On energy alone, against a full bath:
 
 That first row is just water. Bath and shower share the same hot water, so whichever uses fewer litres wins, and at 15 litres a minute you reach 80 litres in five minutes and 20 seconds.
 
-Your shower may be nowhere near 15 litres a minute. To find out, time how long it takes to fill a 10-litre bucket. If it takes 60 seconds, that's 10 litres a minute, and you'd have eight minutes before you matched a full bath.
+Your mixer or power shower may be nowhere near 15 litres a minute. To find out, time how long it takes to fill a 10-litre bucket. If it takes 60 seconds, that's 10 litres a minute, and you'd have eight minutes before you matched a full bath.
 
 ## If you have a water meter, count the water too
 
 With a water meter, the water can cost as much as heating it.
 
-[Yorkshire Water](https://www.yorkshirewater.com/bill-account/how-we-work-out-your-bill/customers-with-a-meter/) charges 218.38p per cubic metre for water in most of its area in 2026-27, plus 297.61p for sewerage. That's roughly £5 for 1,000 litres, or about 0.5p a litre. Your water company will have its own rates, so check your bill.
+[Yorkshire Water](https://www.yorkshirewater.com/bill-account/how-we-work-out-your-bill/customers-with-a-meter/) charges 218.38p per cubic metre for water in most of its area in 2026-27, plus 297.61p for sewerage. That's roughly £5 for 1,000 litres, or just over 0.5p a litre. Your water company will have its own rates, so check your bill. I've worked out the totals before rounding, so some are a penny out from the columns.
 
 | What you have | Energy | Water | Total |
 |---|---|---|---|
-| Full bath, gas | 36p | 40p | 76p |
-| Mixer shower, 4 minutes, gas | 27p | 30p | 57p |
-| Mixer shower, 8 minutes, gas | 54p | 60p | £1.14 |
-| Electric shower, 4 minutes | 20p | 12p | 32p |
-| Electric shower, 8 minutes | 41p | 24p | 65p |
+| Full bath, gas | 36p | 41p | 77p |
+| Mixer shower, 4 minutes, gas | 27p | 31p | 58p |
+| Mixer shower, 8 minutes, gas | 54p | 62p | £1.16 |
+| Electric shower, 4 minutes | 20p | 12p | 33p |
+| Electric shower, 8 minutes | 41p | 25p | 65p |
 
-On a meter, the electric shower does better. It uses so much less water that you'd need to be in there for about nine minutes before it cost more than a full gas-heated bath.
+On a meter, the electric shower does better. It uses so much less water that you'd need to be in there for about nine minutes before it cost more than a full gas-heated bath. In winter it may use even less than 6 litres a minute, because a 9.5kW shower can only heat about 4.5 litres a minute from 10°C to 40°C.
 
 If you don't have a water meter, the amount you use doesn't change your water bill, so stick with the energy figures.
 
 ## What would switching save?
 
-Say you have a full bath every day, heated by gas, and you swap it for a four-minute mixer shower. That saves about 9p of energy a day, or roughly £33 a year. With a water meter at the Yorkshire rates, you'd save about £36 a year on water as well.
+Say you have a full bath every day, heated by gas, and you swap it for a four-minute mixer shower. That saves about 9p of energy a day, or roughly £33 a year. With a water meter at the Yorkshire rates, you'd save about £38 a year on water as well.
 
 Swap that daily bath for an eight-minute mixer shower and you'd spend about £65 a year more on gas. So if you're giving up baths to save money, the timer matters more than the swap.
 
@@ -85,7 +85,7 @@ You don't have to give them up. I'd do these first:
 
 1. **Fill it less.** Half the water is half the cost, and it takes no kit at all.
 2. **Share the water.** Two children in one bath, or one after the other, is one lot of hot water between them.
-3. **Use the cheap hours, if you have a tank.** On a time-of-use tariff, you can heat an insulated tank with the immersion heater when electricity is cheapest and have the bath later. The [Cheap Watts price checker](/) shows when that is.
+3. **Use the cheap hours, if you heat a tank with electricity.** On a time-of-use tariff, you can run the immersion heater when electricity is cheapest and have the bath later. The [Cheap Watts price checker](/) shows when that is. If you have a gas boiler, stick with gas unless your cheap rate is below about 13p per kWh, which is what the gas route costs for the same heat.
 
 An electric shower can't do that last one. It heats the water as you use it, so you pay whatever the rate is at that moment.
 
@@ -103,6 +103,6 @@ And if you love a full bath once a week, have it. At 36p on gas, that's under £
 
 ## Next step
 
-Time your next shower without trying to be quick, then do the bucket test. Multiply the two and you'll know whether you're using more than an 80-litre bath.
+Time your next shower without trying to be quick. If it's electric, compare your minutes with the table above. If it's a mixer or power shower, do the bucket test too, then multiply your minutes by the litres per minute. Over 80 litres, and a full bath would have been cheaper.
 
 If your home could heat water with either gas or electricity, put your own prices into the [gas or electric tool](/gas-or-electric/) to see which is cheaper for you.
