@@ -94,7 +94,7 @@ The councils' leaflet also says babies, and people with medical conditions that 
 - never buy one second-hand
 - never use one with an air flow pressure relief mattress, or if you use emollient creams
 
-I've covered running costs at other settings in [how much an electric blanket costs to run](/blog/electric-blanket-running-cost-uk/). Those sums used October prices, so add a bit.
+I've covered longer running times, including all night, in [how much an electric blanket costs to run](/blog/electric-blanket-running-cost-uk/). Those sums used October prices, so add a bit.
 
 ## Is it worth buying one to save money?
 
