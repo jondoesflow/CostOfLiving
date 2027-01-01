@@ -16,7 +16,7 @@ Either way you're talking about pennies a night. Here are the sums, plus the one
 
 **Electricity: 32.11p per kWh.** That's the Flexible Octopus Direct Debit rate for Yorkshire from 1 January 2027, which I checked in the [Octopus price data](https://api.octopus.energy/v1/products/VAR-22-11-01/electricity-tariffs/E-1R-VAR-22-11-01-M/standard-unit-rates/) on 1 January 2027. Yours depends on where you live and how you pay, and it's on your bill.
 
-**The bottle.** I've assumed it holds 2 litres and you fill it two-thirds full, so about 1.3 litres. The water starts at 15°C, and the kettle gets 90% of its electricity into the water. That works out at about 0.15 kWh.
+**The bottle.** I've assumed it holds 2 litres and you fill it two-thirds full, so about 1.33 litres. The water goes from 15°C to boiling, and the kettle gets 90% of its electricity into the water. That works out at about 0.15 kWh.
 
 **The blanket.** 100W is the typical figure we use on Cheap Watts. Some use less, so I've done 60W as well. The wattage is on the label, and if yours has a separate control for each side, check whether the figure is for one side or both.
 
@@ -37,13 +37,15 @@ The tipping point is easy to work out for your own blanket. One fill of the bott
 - **100W blanket:** the bottle is cheaper after about 1 hour 30 minutes.
 - **60W blanket:** the bottle is cheaper after about 2 hours 25 minutes.
 
+If your answer is more than three hours, the blanket is the cheaper choice, because the bottle will have cooled down by then.
+
 ## How long does a hot water bottle stay warm?
 
 About three hours, going by [Which?](https://www.which.co.uk/news/article/hot-water-bottle-or-electric-blanket-whats-best-and-cheapest-at-keeping-you-warm-in-bed-alwIf3N5e4G5). It says a bottle cools enough after that to be less effective. Its testing found bottles with covers did better overall, and its tip is to spend the money on a thicker cover rather than an expensive bottle.
 
 Spread over three hours, my 4.7p comes to about 1.6p an hour. Which? makes it about 1.8p, from a slightly higher cost to boil the kettle, so we're close.
 
-It puts electric blankets at roughly 2p to 6p an hour, and says the bottle uses the least energy of the options it compared. That's true hour for hour. But if all you want is a bed that isn't freezing when you climb in, you don't need three hours of heat, and that's where the blanket gets ahead.
+It puts electric blankets at roughly 2p to 6p an hour, and says the bottle uses the least energy of the options it compared. On my figures that's true hour for hour for a 60W or 100W blanket. But if all you want is a bed that isn't freezing when you climb in, you don't need three hours of heat, and that's where the blanket gets ahead.
 
 ## Two ways to make the bottle cheaper
 
@@ -57,27 +59,28 @@ It's tempting to skip the kettle and use the hot tap. The same guide says not to
 
 ## Two ways to make the blanket cheaper
 
-**Put it on a timer, if it has one.** An hour at 100W is 3.2p. Forget about it for three hours and it's 9.6p. Use the blanket's own timer if it has one, or set a reminder on your phone.
+**Don't leave it on by accident.** An hour at 100W is 3.2p. Forget about it for three hours and it's 9.6p. Use the blanket's own timer if it has one, or set a reminder on your phone.
 
-**Turn it down once the bed is warm.** Lower settings normally draw less power. Check the label or the manual for the figures.
+**Turn it down once the bed is warm, if it's made for all-night use.** Lower settings normally draw less power. If it isn't made for that, unplug it before you get in.
 
 If you're on a time-of-use tariff, the [Cheap Watts price checker](/) shows what electricity costs at bedtime. I wouldn't change your routine for it, though. On something this small, a cheaper half hour might save you a penny.
 
 ## Never use both at once
 
-A hot water bottle on top of an electric blanket sounds lovely. Don't do it. [Electrical Safety First](https://www.electricalsafetyfirst.org.uk/media-centre/press-releases/2026/03/concerns-as-electric-blanket-fires-hit-five-year-high) says never to pair them, because you could get an electric shock if water comes into contact with the blanket.
+A hot water bottle on top of an electric blanket sounds lovely. Don't do it. [Electrical Safety First](https://www.electricalsafetyfirst.org.uk/press-and-media/concerns-as-electric-blanket-fires-hit-five-year-high/) says never to pair them, because you could get an electric shock if water comes into contact with the blanket.
 
 Pick one for the night and stick with it.
 
 ## Hot water bottle safety
 
-A burst bottle can cause a nasty burn, so these are worth two minutes:
+A burst bottle can cause a nasty burn, so these are worth two minutes. They come from [MoneySavingExpert's guide](https://blog.moneysavingexpert.com/utilities/hot-water-bottle) unless I say otherwise.
 
-- **Check its age.** UK bottles should have a flower-shaped date wheel on the funnel. The number in the middle is the year it was made, and MoneySavingExpert explains how to read the rest.
-- **Replace it regularly.** Northern Ireland's councils say [at least every two years](https://causewaycoastandglens.gov.uk/uploads/general/4020._OPSS_SAFETY_AWARENESS_LEAFLET_148x170.pdf). MoneySavingExpert says the general recommendation is two to three years. Bin it sooner if it's cracked, worn or leaking.
+- **Never fill it with boiling water.** It can damage the bottle and make it burst. [Which?](https://www.which.co.uk/news/article/hot-water-bottle-or-electric-blanket-whats-best-and-cheapest-at-keeping-you-warm-in-bed-alwIf3N5e4G5) says to let the boiled water cool for at least five minutes first, or you can mix in cold water as above.
+- **Check its age.** UK bottles should have a flower-shaped date wheel on the funnel. The number in the middle is the year it was made, and the guide explains how to read the rest.
+- **Replace it regularly.** Northern Ireland's councils say [at least every two years](https://causewaycoastandglens.gov.uk/uploads/general/4020._OPSS_SAFETY_AWARENESS_LEAFLET_148x170.pdf). MoneySavingExpert puts it at two to three years. Bin it sooner if it's cracked, worn or leaking.
 - **Don't overfill it.** Two-thirds is the limit unless the bottle is designed to be filled to the top. Squeeze the air out before you put the stopper in.
 - **Keep it off your skin.** Use a cover.
-- **Take it out before you go to sleep.** MoneySavingExpert says to remove it once the bed is warm.
+- **Take it out before you go to sleep.** Remove it once the bed is warm.
 
 The councils' leaflet also says babies, and people with medical conditions that include loss of sensation, shouldn't be given one.
 
@@ -103,10 +106,10 @@ Neither one heats the room, though, so a bottle or blanket isn't a replacement f
 
 ## So which should you use?
 
-- **You just want to get into a warm bed:** electric blanket, on for an hour or less, then off.
-- **You like to sit up reading for a couple of hours:** hot water bottle, with a good cover.
+- **You just want to get into a warm bed:** electric blanket, on for an hour or less, then unplugged before you get in.
+- **You want about three hours of heat while you sit up reading:** hot water bottle, with a good cover.
 - **You want the cheapest option with nothing new to buy:** whichever one is already in the cupboard, as long as it's in date and in good condition.
 
 ## Next step
 
-Before you use either one tonight, check its age. Look for the date wheel on the bottle, or the label on the blanket. While you've got the label in front of you, note the wattage and divide 146 by it. That's how many hours you can run the blanket before the bottle would have been cheaper.
+Before you use either one tonight, check its age: the date wheel on the bottle, or when you bought the blanket. Then find the wattage on the blanket's label and divide 146 by it. That's how many hours you can run the blanket before the bottle would have been cheaper, up to the three hours a bottle lasts.
