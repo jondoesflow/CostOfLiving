@@ -99,7 +99,7 @@ If you already own a hot water bottle, no. Switching to a 100W blanket for an ho
 
 The bigger saving is what either of them replaces. A 2kW electric heater costs about 64p an hour on the same rate. That's nearly 14 hot water bottles. If you've been running a heater to take the edge off the bedroom before bed, this is the swap I'd make first.
 
-Neither one heats the room, though. If anyone at home is older, very young or unwell, don't use a warm bed as a reason to leave the bedroom cold.
+Neither one heats the room, though, so a bottle or blanket isn't a replacement for heating a bedroom that's too cold for you.
 
 ## So which should you use?
 
