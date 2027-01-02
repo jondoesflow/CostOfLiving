@@ -36,9 +36,9 @@ I've used boiling water because it's easy to picture. The yearly column assumes 
 | Induction | 0.11 kWh | 3.5p | £39 |
 | Ceramic electric | 0.14 kWh | 4.5p | £49 |
 
-Induction costs about £12 a year more than gas in that example, and about £11 a year less than ceramic.
+Induction costs about £12 a year more than gas in that example, and about £11 a year less than ceramic. (I've worked out the gaps before rounding.)
 
-Some sources are kinder to induction. [ENERGY STAR](https://www.energystar.gov/sites/default/files/2025-06/2025%20Electric%20Cooking%20Products%20Factsheet.pdf), the US government's efficiency label, says about 85% of the energy reaches the food with induction, against about 33% for gas. Use those figures and the gap shrinks to about £5 a year. Gas is still a little cheaper.
+Some sources are kinder to induction. [ENERGY STAR](https://www.energystar.gov/sites/default/files/2025-06/2025%20Electric%20Cooking%20Products%20Factsheet.pdf), the US government's efficiency label, says about 85% of the energy reaches the food with induction, against about 33% for gas. Use those figures and the gap shrinks to £4 or £5 a year. Gas is still a little cheaper.
 
 ## The price where induction wins
 
@@ -64,7 +64,7 @@ Overnight tariffs are less help again. Not many of us fancy a stir fry at 2am.
 
 If the hob is your last gas appliance, you're paying a gas standing charge just to cook.
 
-On Flexible Octopus in Yorkshire [that charge](https://api.octopus.energy/v1/products/VAR-22-11-01/gas-tariffs/G-1R-VAR-22-11-01-M/standing-charges/) is 28.77p a day, or about £105 a year. Add the £26 of gas from my example and you're at £131 a year. Induction would cost £39, so you'd be about £93 a year better off once rounding is out of the way.
+On Flexible Octopus in Yorkshire [that charge](https://api.octopus.energy/v1/products/VAR-22-11-01/gas-tariffs/G-1R-VAR-22-11-01-M/standing-charges/) is 28.77p a day, or about £105 a year. Add the £26 of gas from my example and you're at £131 a year. Induction would cost £39, so you'd be about £93 a year better off.
 
 This is worth knowing if you're getting a heat pump and wondering whether to keep the gas hob.
 
@@ -74,11 +74,11 @@ If you have a gas boiler, none of this applies. You'll be paying that standing c
 
 ## What the switch costs
 
-A £12 or £5 gap in running costs is small next to the cost of changing over. Which? lists what can be involved in [swapping from gas to electric](https://www.which.co.uk/reviews/hobs/article/how-to-install-a-hob-azY3g7l9bHGe):
+For most homes, swapping gas for induction means paying up front and then paying a little more each year to cook. If the hob is your last gas appliance, set these costs against that £93 a year. Which? lists what can be involved in [swapping from gas to electric](https://www.which.co.uk/reviews/hobs/article/how-to-install-a-hob-azY3g7l9bHGe):
 
 - **Gas work.** The gas line needs capping. The [Health and Safety Executive](https://www.hse.gov.uk/gas/domestic/faqs.htm) says anyone employed to work on gas appliances in a home must be Gas Safe registered. I wouldn't treat this as a DIY job.
-- **Electrical work.** In most cases you'll need a dedicated electrical circuit, which Which? says can be disruptive and expensive. Get a quote before you order the hob.
-- **Pans.** They need a magnetic base. Hold a fridge magnet to the bottom of each one. If it sticks, the pan will probably work.
+- **Electrical work.** In most cases you'll need a dedicated electrical circuit, which Which? says can be disruptive and expensive. Use a registered electrician, and get a quote before you order the hob.
+- **Pans.** They need a magnetic base. [Which? suggests](https://www.which.co.uk/news/article/things-you-should-know-before-switching-to-an-induction-hob-ajqoO2Z5QzWj) checking yours with a magnet. If it sticks, the pan will probably work.
 
 ## Reasons to switch that aren't the bill
 
@@ -95,11 +95,11 @@ One safety point. If you have a pacemaker, the [British Heart Foundation](https:
 These cost nothing:
 
 1. **Heat less water.** Half a litre costs half as much as a litre, whatever the hob.
-2. **Match the pan to the ring.** In [one US lab test](https://www.aceee.org/files/proceedings/2014/data/papers/9-702.pdf), an electric coil ring at full power went from 83% efficient with a large pan to 42% with a small one. Induction barely changed.
-3. **On a ceramic or solid-plate hob, boil the water in the kettle.** Then tip it into the pan. I did the sums in [kettle or hob](/blog/kettle-vs-hob-cheapest-way-to-boil-water/).
+2. **Match the pan to the ring.** In [one US lab test](https://www.aceee.org/files/proceedings/2014/data/papers/9-702.pdf), an electric coil ring at full power went from 83% efficient with a large pan to 42% with a small one. Induction barely changed, although the coil did slightly better than induction with the large pan.
+3. **On a ceramic or solid-plate hob, boil the water in the kettle.** Then tip it into the pan. The tool has a kettle at 0.11 kWh a litre, against 0.14 kWh for a ceramic hob. There's more in [kettle or hob](/blog/kettle-vs-hob-cheapest-way-to-boil-water/).
 
 ## Next step
 
-Find the two unit rates on your latest bill. Double the gas one and compare it with the electricity one, and you'll know which hob is cheaper for you.
+Find the two unit rates on your latest bill. Double the gas one and compare it with the electricity one, and you'll have a good idea which hob is cheaper for you.
 
 Then put your prices into the [gas or electric tool](/gas-or-electric/). It compares the hob, and the oven, air fryer and microwave too, which is useful if you're choosing what to cook on tonight.
