@@ -118,3 +118,4 @@ on the day stays out. Confirmed measures that touch these topics:
 - [x] Does defrosting your freezer save money? (habits; tool: switch) (2026-12-30: added when every queued topic was used)
 - [x] Is it cheaper to have a bath or a shower? (habits; tool: gas) (2026-12-31: added when every queued topic was used)
 - [x] Is a hot water bottle cheaper than an electric blanket? (habits; tool: when) (2027-01-01: added when every queued topic was used)
+- [x] Is an induction hob cheaper to run than gas? (habits; tool: gas) (2027-01-02: added when every queued topic was used)
